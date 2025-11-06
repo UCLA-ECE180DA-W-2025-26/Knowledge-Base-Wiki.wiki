@@ -16,23 +16,51 @@ The relationship between disparity and depth can be derived from similar triangl
 <img width="103" height="58" alt="Screenshot 2025-11-05 at 11 19 02 PM" src="https://github.com/user-attachments/assets/49137545-0c93-464a-846f-23ebf15a7b6f" />
 
 
-This equation shows that depth is inversely proportional to disparity: as objects move farther away, the difference between their positions in the two images becomes smaller. Objects close to the cameras, on the other hand, have large disparities.
+This equation shows that depth is inversely proportional to disparity: as objects move farther away, the difference between their positions in the two images becomes smaller. On the other hand, objects close to the cameras have large disparities.
+
+When a 3D point P(X,Y,Z) is observed by both cameras, it projects to two points on the image planes, 𝑝𝐿(𝑥𝐿,𝑦) and 𝑝𝑅(𝑥𝑅,𝑦). The difference between the x-coordinates, 𝑑=𝑥𝐿−𝑥𝑅 is also the disparity.
 
 This simple mathematical relationship is what makes stereo depth perception work. In practice, the process involves finding matching features in the left and right images, calculating their disparity, and then using the above formula to determine how far away they are.
 
-<img width="1200" height="484" alt="image" src="https://github.com/user-attachments/assets/87467d3a-ff39-432b-a480-8fa72143b724" />
+<img width="1000" height="304" alt="image" src="https://github.com/user-attachments/assets/87467d3a-ff39-432b-a480-8fa72143b724" />
 
 # From Disparity to Depth
 
-Once the images are calibrated and rectified, the next step is to find the corresponding features between them. Each pixel in the left image is compared with pixels along the same row in the right image to locate the one that looks most similar — for example, by comparing brightness patterns or texture blocks. The difference in the x-coordinate positions of these matching pixels is the disparity.
+Once the images are calibrated and rectified, the next step is to find the corresponding features between them. Each pixel in the left image is compared with pixels along the same row in the right image to locate the one that looks most similar; for example, by comparing brightness patterns or texture blocks. The difference in the x-coordinate positions of these matching pixels is the disparity.
 
 After disparity values are computed for every pixel, they can be translated into actual distances using the triangulation equation. The result is a depth map, an image in which pixel intensity represents the distance to each point in the scene. Brighter pixels correspond to closer objects, and darker pixels indicate farther ones.
 
-The accuracy of the depth map depends heavily on image quality, lighting, and surface texture. Surfaces that lack visual features, such as plain white walls, can make it difficult to find reliable matches. Similarly, strong lighting differences between the two cameras can lead to inconsistent disparities. In controlled environments, these issues can be mitigated through good lighting and careful camera alignment.
+The accuracy of the depth map depends on image quality, lighting, and surface texture. Surfaces that lack visual features, like plain white walls, can make it difficult to find reliable matches. Similarly, strong lighting differences between the two cameras can lead to inconsistent disparities. In controlled environments, these issues can be mitigated through good lighting and careful camera alignment.
 
-<img width="1000" height="330" alt="image" src="https://github.com/user-attachments/assets/cc26206a-a810-4050-bd1c-3b5748440dee" />
+<img width="600" height="330" alt="image" src="https://github.com/user-attachments/assets/cc26206a-a810-4050-bd1c-3b5748440dee" />
+
+# Matching Pixels to objects
+
+Stereo vision creates a 3D model of a scene from many images. The essential step is the correspondence problem, which is the process of determining which pixel in the left image matches which pixel in the right image. Each pair of matching pixels corresponds to the same physical 3D point.
+
+The simplest methods for patch similarity are:
+
+Sum of Squared Differences (SSD):
+This measure computes the squared difference of pixel values between two patches and sums them. Minimizing SSD identifies the best match but can be sensitive to noise and lighting changes.
+
+Sum of Absolute Differences (SAD):
+This alternative sums the absolute difference between patches. It is better with outliers since large deviations have less influence.
+
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/9325401b-5364-46d4-9f62-4908c9c20a8f" />
+
+
+# Real-World Applications
+
+Stereo depth perception has become an important component in many modern technologies. In autonomous drones, stereo cameras allow for real-time 3D mapping and obstacle avoidance, especially indoors where GPS signals are unreliable. In self-driving vehicles, stereo vision is used alongside LiDAR and radar to identify lane boundaries, pedestrians, and nearby vehicles.
+
+In industrial robotics, stereo systems enable robotic arms to recognize and grasp objects with millimeter precision. Augmented and virtual reality headsets use stereo cameras to reconstruct the user’s surroundings and anchor digital content to real-world surfaces. Even in medical imaging, stereo endoscopes can reconstruct detailed 3D models of internal organs, allowing surgeons to navigate more precisely.
 
 
 # Sources
 1) https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth
 2) https://johnwlambert.github.io/stereo/
+3) https://dev.realsenseai.com/docs/stereo-depth-cameras-for-phones
+4) https://wiki.dfrobot.com/brief_analysis_of_camera_principles
+5) https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/the-rise-of-depth-on-mobile
+
+Word count: 788
