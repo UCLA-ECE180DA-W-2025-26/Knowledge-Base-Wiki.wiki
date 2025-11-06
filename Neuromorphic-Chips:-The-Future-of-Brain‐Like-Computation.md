@@ -14,7 +14,7 @@ This new model of computation marks a clear departure from the con Neumann archi
 
 Neuromorphic computing eliminates this bottleneck issue by collocating processing and memory within each artificial neuron. These systems store and process data in the same physical location, allowing for faster and more efficient computation. Neuromorphic chips are highly parallel, containing up to millions of neurons that can operate concurrently on different tasks. Neurons and synapses activate only in response to spikes from other neurons, which minimizes energy waste. Additionally, these systems dynamically adjust their internal connections and voltage thresholds in response to new information, showing adaptability and plasticity like we can find in the human brain. This design also has a high fault tolerance. Since the information is distributed across multiple pathways, the system is able to maintain functionality even when individual components fail. Together, these features represent a fundamental shift from linear, sequential computing toward a model that’s robust and inherently intelligent.
 
-![von Neumann vs Neuromorphic](https://www.researchgate.net/figure/Comparison-between-vonNeumann-and-neural-network-computing-architectures_fig1_329406406)
+
 
 ## Notable Neuromorphic Systems: Loihi and TrueNorth
 As research in neuromorphic computing advances, several groundbreaking chips have emerged, each revealing the potential of brain-inspired architectures. Among the most notable examples are Intel’s Loihi and IBM’s TrueNorth, both of which represent significant milestones in the expansion of neuromorphic hardware. 
