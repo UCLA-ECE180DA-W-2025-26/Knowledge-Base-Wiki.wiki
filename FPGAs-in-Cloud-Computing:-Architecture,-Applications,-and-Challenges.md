@@ -4,6 +4,7 @@
 
 Modern cloud data centers rely on specialized hardware to accelerate workloads such as machine learning, searching databases, and network processing. These applications require a combination of high-performance computing and the flexibility to adapt as algorithms change. One solution cloud providers propose is utilizing both specialized hardware accelerators and general-purpose processors, such as the CPU (Central Processing Unit). Figure 1 demonstrates the architecture of heterogeneous computing systems that combine general-purpose processors with specialized accelerators such as GPUs (Graphics Processing Units) and FPGAs (Field Programmable Gate Arrays).
 
+
 <img width="623" height="399" alt="image" src="https://github.com/user-attachments/assets/c5c2b00b-ade6-4d05-a392-1ecf3e72853b" />
 
 **Figure 1**. General Architecture of a Heterogeneous Computing System. 
@@ -11,6 +12,7 @@ Modern cloud data centers rely on specialized hardware to accelerate workloads s
 **Source**: https://doc.sling.si/en/workshops/hls-for-fpga/01-intro/02-hetero-computing/ 
 
 One of the most adaptable accelerators is the FPGA. FPGAs are reconfigurable integrated circuits that are made up of thousands of programmable logic elements connected through a configurable routing network. After fabrication, hardware engineers can program the device to implement custom digital circuits for any application. This quality is what makes the FPGA faster, more flexible, and more energy efficient than CPUs for specialized workloads. 
+
 
 <img width="774" height="400" alt="image" src="https://github.com/user-attachments/assets/9113f050-b139-48c3-9ecf-1b9f06f770c3" />
 
@@ -24,6 +26,7 @@ Modern FPGAs often include embedded processor cores, forming an FPGA-SoC (FPGA-S
 At the lowest level, the FPGA is built up of a grid of configurable logic blocks (CLBs) connected by programmable routing. Each CLB contains several Adaptive Logic Modules (ALMs) as shown in Figure 3. 
 
 The core of an ALM is the lookup table (LUT) that stores an 8-entry truth table to implement combinational logic. Each ALM also contains a full adder, multiplexors, and registers. The full adder allows for arithmetic computation, multiplexors control data flow, and registers store state for sequential logic. By reconfiguring how thousands of ALMs are interconnected, an FPGA can be programmed to implement custom hardware such as neural network accelerators, network interface cards (NICs), and various other custom hardware.
+
 
 <img width="461" height="330" alt="image" src="https://github.com/user-attachments/assets/0b5526f0-5aa2-432b-bb82-944aad5df045" />
 
@@ -48,6 +51,7 @@ The applications of FPGAs in cloud computing environments include:
 
 Microsoft Azure’s initial approach in Project Catapult was to allocate one FPGA per server blade connected through PCI Express. The FPGA functions as a co-processor to accelerate latency-sensitive tasks while the CPU executes more general-purpose control tasks. Multiple FPGAs are interconnected in a torus network to share workloads across multiple racks of servers. As a result, Microsoft Azure was able to deploy FPGAs in data centers and achieve up to 95% throughput in web search services [1]. 
 
+
 <img width="782" height="360" alt="image" src="https://github.com/user-attachments/assets/d5cac1b8-1ac6-4a0c-9eee-234e34be558a" />
 
 **Figure 4**. Project Catapult datacenter topology and FPGA integration.
@@ -58,6 +62,7 @@ Microsoft Azure’s initial approach in Project Catapult was to allocate one FPG
 
 Microsoft Azure later introduced a network-attached configuration that places the FPGAs between the network interface cards and the top-of-rack (TOR) switches[6]. Traffic passes through the FPGA before racing the CPU, allowing the FPGA to perform inline encryption and software-defined networking (SDN) acceleration. Microsoft shows that the bump-in-the-wire FPGA configuration maintains line-rate 40 Gb/s throughput and sub-10 µs round-trip latencies across thousands of nodes, enabling cloud services to handle more than twice the offered load compared to a purely software path [2].
 
+
 <img width="496" height="245" alt="image" src="https://github.com/user-attachments/assets/0e2a7e47-e493-4149-9484-69252618526c" />
 
 **Figure 5**. Azure SmartNIC “Bump-in-the-wire” Architecture
@@ -67,6 +72,7 @@ Microsoft Azure later introduced a network-attached configuration that places th
 ### 3. FPGA-as-a-Service (AWS F1 Instances)
 
 Amazon Web Services (AWS) takes a different approach to offer an FPGA as a service. Each F1 instance provides access to one or more Xilinx UltraScale+ FPGAs, which customers can program using Amazon’s hardware development kit and runtime API[4]. This allows customers to deploy custom accelerators for genomic analysis, video transcoding, and financial modeling in a virtualized cloud environment. 
+
 
 <img width="596" height="333" alt="image" src="https://github.com/user-attachments/assets/eec662b8-9be0-43d7-8744-f60ad6a5e38e" />
 
