@@ -35,7 +35,6 @@ INAs will continue to play an important role in the future of medical devices li
 
 ## References
 https://www.electronics-tutorials.ws/opamp/instrumentation-amplifier.html
-
 https://www.analog.com/media/en/training-seminars/design-handbooks/designers-guide-instrument-amps-complete.pdf
 https://www.archivemarketresearch.com/reports/instrumentation-amplifiers-496704#summary
 https://pmc.ncbi.nlm.nih.gov/articles/PMC9961860/
