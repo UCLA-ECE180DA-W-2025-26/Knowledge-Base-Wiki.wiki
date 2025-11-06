@@ -101,6 +101,8 @@ Deploying one FPGA per server introduces significant power and cooling demands. 
 ## Conclusion:
 FPGAs extend the flexibility of cloud computing. Their reconfigurable logic enables data centers to accelerate a wide range of workloads without committing to fixed silicon. Architectures such as Microsoft’s Project Catapult and AWS F1 demonstrate that programmable hardware can scale efficiently across thousands of servers. FPGAs face challenges in complexity, security, and power, but remain a key step toward a more adaptable and heterogeneous cloud.
 
+**Word Count**: 1107
+
 ## References:
 
 [1] https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Catapult_ISCA_2014.pdf
