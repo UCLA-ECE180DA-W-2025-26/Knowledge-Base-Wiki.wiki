@@ -1,7 +1,5 @@
 # The Use of Instrumentation Amplifiers in Medical Devices
 
-***
-
 ## Introduction
 Instrumentation amplifiers, also called INAs, are amplifiers used to boost very small voltage differences, while ignoring unwanted noise that appears on both inputs. Compared to standard operational amplifiers (op-amps), they provide much higher input impedance, precise gain control, and strong common mode noise rejection, which makes them especially useful for measuring tiny signals in electrically noisy settings. In medical devices, INAs are essential for capturing physiological signals such as electrocardiograms (ECGs), electroencephalograms (EEGs), and electromyograms (EMGs). These signals are usually in the range of microvolts, therefore accurate and stable amplification is very important for reliable readings. For that reason, INAs have become an important part of many modern medical devices and diagnostic systems.
 
@@ -32,6 +30,18 @@ Even though INAs are very useful in medical devices, there are always going to b
 
 ## Future Trends and Conclusion
 INAs will continue to play an important role in the future of medical devices like the ECG, EEG, and EMG. Ongoing improvements to make them more power efficient and more integrated, which is essential for the growing field of wearable medical devices. Advances in low power CMOS technology allow these INAs to run longer on batteries while maintaining high accuracy. As medical systems move toward wireless and continuous monitoring, INAs will be key to capturing clean, reliable physiological signals. In the future, they are expected to work closely with AI based signal processing to provide faster and more precise health analysis. Overall, INAs remain a vital part of modern and emerging medical devices, supporting accurate diagnosis and better patient care.
+
+## References
+https://www.electronics-tutorials.ws/opamp/instrumentation-amplifier.html
+https://www.analog.com/media/en/training-seminars/design-handbooks/designers-guide-instrument-amps-complete.pdf
+https://www.archivemarketresearch.com/reports/instrumentation-amplifiers-496704#summary
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9961860/
+https://www.allaboutcircuits.com/technical-articles/practical-uses-of-instrumentation-amplifiers/
+https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes2.pdf
+
+## Image and Equation References
+https://en.wikipedia.org/wiki/Instrumentation_amplifier
+https://www.circuitlab.com/circuit/9x6jt5m74u23/ecg-circuit-christopher-iuliucci/
 
 
 
