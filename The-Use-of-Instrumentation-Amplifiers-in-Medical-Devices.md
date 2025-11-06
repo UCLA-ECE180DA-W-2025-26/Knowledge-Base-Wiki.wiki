@@ -20,7 +20,8 @@ INAs in medical devices need to be very precise and reliable because they measur
 ## Applications in Medical Devices
 INAs are used in many types of medical devices that measure the electrical physiological signals from the body. One common example is the ECG, which records the electrical signals produced by the heart. The INA boosts these small signals so they can be displayed and analyzed to check heart health. An EEG measures the electrical activity of the brain. Again, the INA helps amplify these small signals from the brain. They are also used in EMG to measure muscle activity, where strong noise rejection is needed because of motion and electrical interference. In addition, INAs are found in blood pressure monitors, pulse oximeters, and biosensors, where they amplify signals from sensors or photodiodes. In all of these applications, the INA acts as the first stage that converts weak physiological signals into stronger, cleaner electrical signals for processing and interpretation.
 
-<img width="634" height="400" alt="ecg_circuit" src="https://github.com/user-attachments/assets/7a309e82-be34-4b74-b306-c8af0dc4fd6e" />
+<img width="1102" height="526" alt="Screenshot 2025-11-06 at 3 27 16 PM" src="https://github.com/user-attachments/assets/5e59e24f-3187-4aa7-853f-fe5e996dc79f" />
+
 > Figure 2: Example ECG circuit using an INA.
 
 ## Circuit Implementation Considerations
