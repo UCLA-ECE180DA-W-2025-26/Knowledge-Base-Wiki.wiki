@@ -53,22 +53,22 @@ Looking ahead, Speech-LLMs and multimodal systems that integrate text, speech, a
 The history of speech processing follows a complex story of many different disciplines and approaches. What began as separate efforts in recognition and synthesis has converged into the unified, end-to-end neural networks of today. Modern models not only perceive and produce speech but also understand context across modalities. Speech technologies are evolving beyond tools of communication toward collaborative, multimodal partners that engage with humans naturally, intelligently, and creatively.
 
 # Sources
-Filterbank Analysis: https://labrosa.ee.columbia.edu/doc/HTKBook21/node54.html
-Source-filter model diagram: https://www.researchgate.net/figure/Source-filter-model-of-speech-production_fig1_265566668
-Source-filter Model: https://en.wikipedia.org/wiki/Source%E2%80%93filter_model
-Cepstral Analysis: https://en.wikipedia.org/wiki/Cepstrum
-Dynamic Time Warping: https://en.wikipedia.org/wiki/Dynamic_time_warping
-HMMs: https://web.stanford.edu/~jurafsky/slp3/A.pdf
-GMM-HMM: https://www.researchgate.net/figure/GMM-HMM-mixture-model_fig1_349936433
-Klatt Formant Synthesis and Concatenative Synthesis: http://research.spa.aalto.fi/publications/theses/lemmetty_mst/chap5.html
-i-vector:https://www.sciencedirect.com/science/article/pii/S1877050918314042/pdf?md5=dab706b855cbd1125a2bba358ac1232a&pid=1-s2.0-S1877050918314042-main.pdf
-DNN-HMM: https://ieeexplore.ieee.org/document/5740583
-CTC: https://en.wikipedia.org/wiki/Connectionist_temporal_classification
-Attention is All You Need: https://arxiv.org/abs/1706.03762
-OpenAI Whisper: https://cdn.openai.com/papers/whisper.pdf
-Conformer: https://arxiv.org/abs/2005.08100
-x-vector: https://ieeexplore.ieee.org/document/8461375
-ECAPA-TDNN: https://arxiv.org/abs/2005.07143
-Meta wav2vec 2.0: https://arxiv.org/abs/2006.11477
-Meta HuBERT: https://arxiv.org/abs/2106.07447
-Microsoft Phi-4 Multimodal: https://arxiv.org/abs/2503.01743
+Filterbank Analysis: https://labrosa.ee.columbia.edu/doc/HTKBook21/node54.html  
+Source-filter model diagram: https://www.researchgate.net/figure/Source-filter-model-of-speech-production_fig1_265566668  
+Source-filter Model: https://en.wikipedia.org/wiki/Source%E2%80%93filter_model  
+Cepstral Analysis: https://en.wikipedia.org/wiki/Cepstrum  
+Dynamic Time Warping: https://en.wikipedia.org/wiki/Dynamic_time_warping  
+HMMs: https://web.stanford.edu/~jurafsky/slp3/A.pdf  
+GMM-HMM: https://www.researchgate.net/figure/GMM-HMM-mixture-model_fig1_349936433  
+Klatt Formant Synthesis and Concatenative Synthesis: http://research.spa.aalto.fi/publications/theses/lemmetty_mst/chap5.html  
+i-vector:https://www.sciencedirect.com/science/article/pii/S1877050918314042/pdf?md5=dab706b855cbd1125a2bba358ac1232a&pid=1-s2.0-S1877050918314042-main.pdf  
+DNN-HMM: https://ieeexplore.ieee.org/document/5740583  
+CTC: https://en.wikipedia.org/wiki/Connectionist_temporal_classification  
+Attention is All You Need: https://arxiv.org/abs/1706.03762  
+OpenAI Whisper: https://cdn.openai.com/papers/whisper.pdf  
+Conformer: https://arxiv.org/abs/2005.08100  
+x-vector: https://ieeexplore.ieee.org/document/8461375  
+ECAPA-TDNN: https://arxiv.org/abs/2005.07143  
+Meta wav2vec 2.0: https://arxiv.org/abs/2006.11477  
+Meta HuBERT: https://arxiv.org/abs/2106.07447  
+Microsoft Phi-4 Multimodal: https://arxiv.org/abs/2503.01743  
