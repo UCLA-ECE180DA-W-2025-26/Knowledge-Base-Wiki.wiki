@@ -19,3 +19,10 @@ The relationship between disparity and depth can be derived from similar triangl
 This equation shows that depth is inversely proportional to disparity: as objects move farther away, the difference between their positions in the two images becomes smaller. Objects close to the cameras, on the other hand, have large disparities.
 
 This simple mathematical relationship is what makes stereo depth perception work. In practice, the process involves finding matching features in the left and right images, calculating their disparity, and then using the above formula to determine how far away they are.
+
+<img width="1200" height="484" alt="image" src="https://github.com/user-attachments/assets/87467d3a-ff39-432b-a480-8fa72143b724" />
+
+
+# Sources
+1) https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth
+2) https://johnwlambert.github.io/stereo/
