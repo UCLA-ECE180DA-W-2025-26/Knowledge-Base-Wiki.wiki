@@ -14,16 +14,27 @@ This new model of computation marks a clear departure from the con Neumann archi
 
 Neuromorphic computing eliminates this bottleneck issue by collocating processing and memory within each artificial neuron. These systems store and process data in the same physical location, allowing for faster and more efficient computation. Neuromorphic chips are highly parallel, containing up to millions of neurons that can operate concurrently on different tasks. Neurons and synapses activate only in response to spikes from other neurons, which minimizes energy waste. Additionally, these systems dynamically adjust their internal connections and voltage thresholds in response to new information, showing adaptability and plasticity like we can find in the human brain. This design also has a high fault tolerance. Since the information is distributed across multiple pathways, the system is able to maintain functionality even when individual components fail. Together, these features represent a fundamental shift from linear, sequential computing toward a model that’s robust and inherently intelligent.
 
-
-
-## Notable Neuromorphic Systems: Loihi and TrueNorth
-As research in neuromorphic computing advances, several groundbreaking chips have emerged, each revealing the potential of brain-inspired architectures. Among the most notable examples are Intel’s Loihi and IBM’s TrueNorth, both of which represent significant milestones in the expansion of neuromorphic hardware. 
+<p align="center">
+ <img src="https://ars.els-cdn.com/content/image/1-s2.0-S2542529321000547-gr2.jpg" alt="Intel Loihi 2" width="500"> <br> 
+<b>Neuromorphic Architecture vs von Neumann</b>
+ </p>
 
 ### Intel Loihi
-Developed by Intel, Loihi integrates neuromorphic and conventional cores, supporting over 100,000 neurons and millions of synapses through asynchronous spiking neural networks. Each core implements programmable learning reals and event-driven communication allowing real-time, self-adaptive computation while minimizing energy use. Testing showed that Loihi achieved over 5,000x greater energy efficiency than conventional processors on specific machine learning tasks. Additionally, it demonstrated on-chip learning for both supervised and reinforcement models. Today, Loihi serves as a key research platform for advancing scalable and power-efficient artificial intelligence.
+
+ Developed by Intel, Loihi integrates neuromorphic and conventional cores, supporting over 100,000 neurons and millions of synapses through asynchronous spiking neural networks. Each core implements programmable learning reals and event-driven communication allowing real-time, self-adaptive computation while minimizing energy use. Testing showed that Loihi achieved over 5,000x greater energy efficiency than conventional processors on specific machine learning tasks. Additionally, it demonstrated on-chip learning for both supervised and reinforcement models. Today, Loihi serves as a key research platform for advancing scalable and power-efficient artificial intelligence. 
+
+<p align="center">
+ <img src="https://insights.greyb.com/wp-content/uploads/2024/05/Intel-Loihi-1-1.jpg" alt="Intel Loihi 2" width="500"> <br> 
+<b>Intel Loihi 2</b>
+ </p>
 
 ### IBM TrueNorth
 IBM’s TrueNorth chip focuses on large-scale neural modeling and extreme energy optimization. Built on a Globally Asynchronous Locally Synchronous (GALS) architecture, it models about one million neurons and hundreds of millions of synapses. Memory and computation are col-located within each core. TrueNorth uses a leaky integrate-and-fire model in which neurons only fire in response to spikes. Thus, drastically reduced power consumption will maintain real-time high performance. Operating on just tens of milliwatts, TrueNorth has provided that neuromorphic, event-driven architectures can handle complex sensory and pattern-recognition tasks quite efficiently. Its scalable design marked a major step toward brain-like computing and has inspired even more future research into these cognitive computation systems.
+
+<p align="center">
+ <img src="https://image.dongascience.com/Photo/2019/05/cc841042fc1cc51d8e93477d021b71de.jpg" alt="Intel Loihi 2" width="500"> <br> 
+<b>IBM's TrueNorth</b>
+ </p>
 
 ## Challenges in Neuromorphic Computing
 Despite its potential, neuromorphic computing faces several obstacles to broader adaptation. One key challenge is its reduced accuracy when converting traditional deep neural networks to spiking models. This is due to hardware variability and limits in synaptic precision. The field, as a whole, also lacks standardized benchmarks and evaluation methods, which hinders efforts to compare results or measure progress consistently.
@@ -45,7 +56,8 @@ https://www.cio.com/article/4052223/neuromorphic-computing-and-the-future-of-edg
 
 Photos:
 https://insights.greyb.com/intels-loihi-2-patents/
-https://www.cnet.com/science/ibms-truenorth-processor-mimics-the-human-brain/
-https://www.researchgate.net/publication/390143331/figure/fig1/AS:11431281321563147@1742873387718/Comparison-between-the-traditional-von-Neumann-architecture-and-neuromorphic-computing.ppm
+https://www.dongascience.com/en/news/28816
+https://www.sciencedirect.com/topics/materials-science/neuromorphic-computing
+
 
 
