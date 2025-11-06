@@ -36,14 +36,14 @@ INAs will continue to play an important role in the future of medical devices li
 ## References
 https://www.electronics-tutorials.ws/opamp/instrumentation-amplifier.html
 <br>https://www.analog.com/media/en/training-seminars/design-handbooks/designers-guide-instrument-amps-complete.pdf
-https://www.archivemarketresearch.com/reports/instrumentation-amplifiers-496704#summary
-https://pmc.ncbi.nlm.nih.gov/articles/PMC9961860/
-https://www.allaboutcircuits.com/technical-articles/practical-uses-of-instrumentation-amplifiers/
-https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes2.pdf
+<br>https://www.archivemarketresearch.com/reports/instrumentation-amplifiers-496704#summary
+<br>https://pmc.ncbi.nlm.nih.gov/articles/PMC9961860/
+<br>https://www.allaboutcircuits.com/technical-articles/practical-uses-of-instrumentation-amplifiers/
+<br>https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes2.pdf
 
 ## Image and Equation References
-https://en.wikipedia.org/wiki/Instrumentation_amplifier
-https://www.circuitlab.com/circuit/9x6jt5m74u23/ecg-circuit-christopher-iuliucci/
+<br>https://en.wikipedia.org/wiki/Instrumentation_amplifier
+<br>https://www.circuitlab.com/circuit/9x6jt5m74u23/ecg-circuit-christopher-iuliucci/
 
 
 
