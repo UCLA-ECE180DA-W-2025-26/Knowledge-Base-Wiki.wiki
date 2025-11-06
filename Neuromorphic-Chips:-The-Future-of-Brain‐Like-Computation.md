@@ -7,6 +7,11 @@ As the prime example of information processing, the human brain is regarded as o
 ## How Does it Work?
 Before diving into neuromorphic computing, it’s important to first understand its inspiration: the human brain. Neurons are the fundamental units of the brain and nervous system, responsible for transmitting information through complex networks of interconnected cells. When a neuron becomes active - or “spikes” - electrical and chemical signals travel across junctions called synapses. The brain communicates, learns, and adapts via these synapses with remarkable speed and efficiency. This biological model serves as the blueprint for neuromorphic architecture, where components attempt to mirror the possibilities of neural networks.
 
+<p align="center">
+ <img src="https://www.techtarget.com/rms/onlineimages/neuromorphic_chip-h.png" alt="Intel Loihi 2" width="300"> <br> 
+<b>Neuromorphic Chip</b>
+ </p>
+
 Spiking neural networks (SNNs) are a class of artificial networks designed to emulate how neurons and synapses function. In these systems, spiking neurons act as processing units, each with individual charge, delay, and threshold values that determine when they fire. The neurons are linked by artificial synapses carrying their own weight and delay values, which, in turn, form pathways for communication. Together, these features enable neuromorphic systems to process information dynamically and efficiently, which closely reflect how the human brain operates.
 
 ## Neuromorphic Architecture vs the von Neumann Model
@@ -48,16 +53,27 @@ Looking ahead, these systems could address the growing energy demands of large A
 
 ## Sources
 https://www.ibm.com/think/topics/neuromorphic-computing
+
 https://www.techtarget.com/searchenterpriseai/definition/neuromorphic-computing
+
 https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-intel/
+
 https://open-neuromorphic.org/blog/truenorth-deep-dive-ibm-neuromorphic-chip-design/
+
 https://www.lanl.gov/media/publications/1663/1269-neuromorphic-computing
+
 https://www.cio.com/article/4052223/neuromorphic-computing-and-the-future-of-edge-ai.html
 
 Photos:
+
+https://www.techtarget.com/searchenterpriseai/definition/neuromorphic-computing
+
 https://insights.greyb.com/intels-loihi-2-patents/
+
 https://www.dongascience.com/en/news/28816
+
 https://www.sciencedirect.com/topics/materials-science/neuromorphic-computing
+
 
 
 
