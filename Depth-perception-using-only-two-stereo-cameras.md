@@ -30,7 +30,7 @@ After disparity values are computed for every pixel, they can be translated into
 
 The accuracy of the depth map depends heavily on image quality, lighting, and surface texture. Surfaces that lack visual features, such as plain white walls, can make it difficult to find reliable matches. Similarly, strong lighting differences between the two cameras can lead to inconsistent disparities. In controlled environments, these issues can be mitigated through good lighting and careful camera alignment.
 
-<img width="2432" height="1640" alt="image" src="https://github.com/user-attachments/assets/cc26206a-a810-4050-bd1c-3b5748440dee" />
+<img width="1000" height="330" alt="image" src="https://github.com/user-attachments/assets/cc26206a-a810-4050-bd1c-3b5748440dee" />
 
 
 # Sources
