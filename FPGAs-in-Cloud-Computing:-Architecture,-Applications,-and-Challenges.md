@@ -52,7 +52,7 @@ Microsoft Azure’s initial approach in Project Catapult was to allocate one FPG
 
 ### 2. Network-Attached Model (“Bump in the Wire”)
 
-Microsoft Azure later introduced a network-attached configuration that places the FPGAs between the network interface cards and the top-of-rack (TOR) switches[6]. Traffic flows through the FPGA before the CPU, allowing the FPGA to perform inline encryption and software-defined networking (SDN) acceleration. Microsoft demonstrates that the bump-in-the-wire FPGA configuration achieves line-rate 40 Gb/s throughput and sub-10 µs round-trip latencies across thousands of nodes, enabling cloud services to handle more than twice the offered load compared to a purely software path [2].
+Microsoft Azure later introduced a network-attached configuration that places the FPGAs between the network interface cards and the top-of-rack (TOR) switches[6]. Traffic flows through the FPGA before the CPU, allowing the FPGA to perform inline encryption and SDN acceleration. Microsoft demonstrates that the bump-in-the-wire FPGA configuration achieves line-rate 40 Gb/s throughput and sub-10 µs round-trip latencies across thousands of nodes, enabling cloud services to handle more than twice the offered load compared to a purely software path [2].
 
 
 <img width="496" height="245" alt="image" src="https://github.com/user-attachments/assets/0e2a7e47-e493-4149-9484-69252618526c" />
@@ -78,7 +78,7 @@ Amazon Web Services (AWS) takes a different approach to offer an FPGA as a servi
 - Networking and Security: Inline encryption, compression, and deep packet inspection benefit from FPGAs’ deterministic performance
 - Scientific and Financial Computing: In AWS F1, customers deploy FPGA accelerators for genome sequencing, risk modeling, and algorithmic trading.
 
-The Future of FPGA Acceleration in Datacenters and the Cloud (Bobda et al.) notes that FPGAs increasingly serve as part of heterogeneous data centers, including CPUs, GPUs, and custom ASICs[3]. 
+The Future of FPGA Acceleration in Datacenters and the Cloud (Bobda et al.) notes that FPGAs are increasingly serving as part of heterogeneous data centers, which include CPUs, GPUs, and custom ASICs[3]. 
 
 ## Challenges and Limitations:
 - **System and Design Complexity**: 
@@ -88,12 +88,12 @@ Integrating FPGAs into large-scale cloud infrastructures introduces significant 
 In multi-tenant clouds, shared FPGA resources can expose users to side-channel attacks. Research such as SoK: On the Security Challenges and Risks of Multi-Tenant FPGAs in the Cloud (Zeitouni et al., 2020) explores solutions for secure isolation and bitstream protection [5].
 
 - **Power and Resource Utilization**:
-Deploying one FPGA per server introduces significant power and cooling demands. Each FPGA draws only tens of watts, but scaling to thousands of units results in substantial total power consumption. This demonstrates that power and resource utilization a major constraints in deploying FPGAs in the cloud.
+Deploying one FPGA per server introduces significant power and cooling demands. Each FPGA draws only tens of watts, but scaling to thousands of units results in substantial power consumption. This demonstrates that power and resource utilization are major constraints in deploying FPGAs in the cloud.
 
 ## Conclusion:
 FPGAs extend the flexibility of cloud computing. Their reconfigurable logic enables data centers to accelerate a wide range of workloads without committing to fixed silicon. Architectures such as Microsoft’s Project Catapult and AWS F1 demonstrate that programmable hardware can scale efficiently across thousands of servers. FPGAs face challenges in complexity, security, and power, but remain a key step toward a more adaptable and heterogeneous cloud.
 
-**Word Count**: 1107
+**Word Count**: 997
 
 ## References:
 
