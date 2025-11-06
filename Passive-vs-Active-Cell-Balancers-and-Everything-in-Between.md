@@ -21,7 +21,7 @@ Active cell balancing is based on electromagnetic energy transfer between cells 
 In capacitor-based designs, the same principle applies through electrostatic energy storage given by E = ½ * C * V^2. A capacitor is charged by the higher-voltage cell and then discharged into a weaker one. Each cycle moves a small amount of charge until voltage equilibrium is reached across the pack. The system relies on precise switching control to ensure that the timing of energy transfer matches the desired direction of current flow.
 Active balancing is therefore a controlled redistribution of stored energy governed by Faraday’s Law and conservation of energy. It achieves higher efficiency by physically moving charge between cells instead of burning it off as heat, resulting in lower thermal stress and better overall utilization of the battery pack.
 
-# ## How to Build the System:
+## How to Build the System:
 With the modern day world of semiconductors and ICs, chip companies have simplified the battery balancing system. Utilizing the  BQ76905 chip for battery packs with 2-5 cells we can build a system fit to the design requirements. 
 
 1. Define pack requirements. 
