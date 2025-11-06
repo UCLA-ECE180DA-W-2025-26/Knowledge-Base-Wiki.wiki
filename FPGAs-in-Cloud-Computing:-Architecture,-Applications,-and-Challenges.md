@@ -34,7 +34,8 @@ The core of an ALM is the lookup table (LUT) that stores an 8-entry truth table 
 
 **Source**: https://www.intel.com/content/www/us/en/docs/programmable/683458/current/adaptive-logic-module-alm.html
 
-Why FPGAs in the Cloud?
+## Why FPGAs in the Cloud?
+
 Cloud workloads often consist of specialized, parallel operations such as AI inference, search ranking, and encryption. CPUs provide general-purpose computation but are inefficient for highly parallel workloads. GPUs handle highly parallel workloads but lack flexibility for control-flow-heavy and custom workloads. FPGAs provide flexibility and performance to accelerate different algorithms. 
 
 Additionally, FPGAs' reprogrammability allows for cloud providers to repurpose existing hardware as workloads evolve. The same hardware used for search ranking can be later reprogrammed for accelerated neural network inference and encryption. 
