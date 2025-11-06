@@ -7,3 +7,7 @@ An INA uses three op-amps and works by amplifying the small voltage differences 
 <img width="400" height="320" alt="ina" src="https://github.com/user-attachments/assets/3126d663-2c53-4bb3-ad34-b6b78c53ba2f" />
 
 > Figure 1: A typical instrumentation amplifier topology.
+
+<img width="634" height="144" alt="ina_eq" src="https://github.com/user-attachments/assets/74bee78a-79e3-4b5f-b31f-7242a13171a2" />
+
+> Equation 1: Transfer function of typical instrumentation amplifier topology.
