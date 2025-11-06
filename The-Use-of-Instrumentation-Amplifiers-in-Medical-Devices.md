@@ -42,7 +42,7 @@ https://www.electronics-tutorials.ws/opamp/instrumentation-amplifier.html
 <br>https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes2.pdf
 
 ## Image and Equation References
-<br>https://en.wikipedia.org/wiki/Instrumentation_amplifier
+https://en.wikipedia.org/wiki/Instrumentation_amplifier
 <br>https://www.circuitlab.com/circuit/9x6jt5m74u23/ecg-circuit-christopher-iuliucci/
 
 
