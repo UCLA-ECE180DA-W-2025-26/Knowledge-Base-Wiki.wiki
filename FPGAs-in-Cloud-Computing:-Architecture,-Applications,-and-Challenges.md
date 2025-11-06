@@ -78,14 +78,14 @@ Amazon Web Services (AWS) takes a different approach to offer an FPGA as a servi
 - Networking and Security: Inline encryption, compression, and deep packet inspection benefit from FPGAs’ deterministic performance
 - Scientific and Financial Computing: In AWS F1, customers deploy FPGA accelerators for genome sequencing, risk modeling, and algorithmic trading.
 
-The Future of FPGA Acceleration in Datacenters and the Cloud (Bobda et al.) notes that FPGAs are increasingly serving as part of heterogeneous data centers, which include CPUs, GPUs, and custom ASICs[3]. 
+The Future of FPGA Acceleration in Datacenters and the Cloud notes that FPGAs are increasingly serving as part of heterogeneous data centers, which include CPUs, GPUs, and custom ASICs[3]. 
 
 ## Challenges and Limitations:
 - **System and Design Complexity**: 
 Integrating FPGAs into large-scale cloud infrastructures introduces significant architectural complexity. Each server must coordinate data movement, clock domains, and coherence between CPUs, network interfaces, and FPGA cards.
 
 - **Security Risks**: 
-In multi-tenant clouds, shared FPGA resources can expose users to side-channel attacks. Research such as SoK: On the Security Challenges and Risks of Multi-Tenant FPGAs in the Cloud (Zeitouni et al., 2020) explores solutions for secure isolation and bitstream protection [5].
+In multi-tenant clouds, shared FPGA resources can expose users to side-channel attacks. Research such as SoK: On the Security Challenges and Risks of Multi-Tenant FPGAs in the Cloud explores solutions for secure isolation and bitstream protection [5].
 
 - **Power and Resource Utilization**:
 Deploying one FPGA per server introduces significant power and cooling demands. Each FPGA draws only tens of watts, but scaling to thousands of units results in substantial power consumption. This demonstrates that power and resource utilization are major constraints in deploying FPGAs in the cloud.
