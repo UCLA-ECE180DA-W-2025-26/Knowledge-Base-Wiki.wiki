@@ -1,0 +1,3 @@
+## Introduction:
+
+Modern cloud data centers rely on specialized hardware to accelerate workloads such as machine learning, searching databases, and network processing. These applications require a combination of high performance computing and the flexibility to adapt as algorithms change. One solution that cloud providers is for this utilizing both specialized hardware accelerators and general purpose processors such as the CPU. Figure 1 demonstrates the general architecture of a heterogeneous computing system that combines general-purpose processors with specialized accelerators such as the GPUs and FPGAs.
