@@ -22,6 +22,16 @@ This simple mathematical relationship is what makes stereo depth perception work
 
 <img width="1200" height="484" alt="image" src="https://github.com/user-attachments/assets/87467d3a-ff39-432b-a480-8fa72143b724" />
 
+# From Disparity to Depth
+
+Once the images are calibrated and rectified, the next step is to find the corresponding features between them. Each pixel in the left image is compared with pixels along the same row in the right image to locate the one that looks most similar — for example, by comparing brightness patterns or texture blocks. The difference in the x-coordinate positions of these matching pixels is the disparity.
+
+After disparity values are computed for every pixel, they can be translated into actual distances using the triangulation equation. The result is a depth map, an image in which pixel intensity represents the distance to each point in the scene. Brighter pixels correspond to closer objects, and darker pixels indicate farther ones.
+
+The accuracy of the depth map depends heavily on image quality, lighting, and surface texture. Surfaces that lack visual features, such as plain white walls, can make it difficult to find reliable matches. Similarly, strong lighting differences between the two cameras can lead to inconsistent disparities. In controlled environments, these issues can be mitigated through good lighting and careful camera alignment.
+
+<img width="2432" height="1640" alt="image" src="https://github.com/user-attachments/assets/cc26206a-a810-4050-bd1c-3b5748440dee" />
+
 
 # Sources
 1) https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth
