@@ -5,4 +5,4 @@ Instrumentation amplifiers, also called INAs, are amplifiers used to boost very 
 An INA uses three op-amps and works by amplifying the small voltage differences between the two input signals while canceling out any voltage that both signals share. The first two op-amps act as input buffers, giving the INA a high input impedance so it doesn’t load the signal. The third op-amp produces the differential output. The overall gain is set with a single external resistor, making it simple to adjust the level of amplification with high accuracy. One of the most important specifications is the common mode rejection ratio (CMRR), which is a measure of how well the INA can block unwanted noise that appears on both inputs. This design helps INAs pick up very small physiological signals despite the existing noise, which is why they are commonly used in medical devices and monitoring equipment.
 
 <img width="800" height="640" alt="ina" src="https://github.com/user-attachments/assets/3126d663-2c53-4bb3-ad34-b6b78c53ba2f" />
-Figure 1: A typical instrumentation amplifier topology.
+````Figure 1: A typical instrumentation amplifier topology.````
