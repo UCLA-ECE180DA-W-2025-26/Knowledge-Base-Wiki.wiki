@@ -8,11 +8,11 @@ An INA uses three op-amps and works by amplifying the small voltage differences 
 
 <img width="634" height="490" alt="ina" src="https://github.com/user-attachments/assets/3126d663-2c53-4bb3-ad34-b6b78c53ba2f" />
 
-> Figure 1: A typical instrumentation amplifier topology.
+> A typical instrumentation amplifier topology.
 
 <img width="634" height="144" alt="ina_eq" src="https://github.com/user-attachments/assets/74bee78a-79e3-4b5f-b31f-7242a13171a2" />
 
-> Equation 1: Transfer function of typical instrumentation amplifier topology.
+> Transfer function of typical instrumentation amplifier topology.
 
 ## Design Requirements
 INAs in medical devices need to be very precise and reliable because they measure extremely small signals from the body. Because of this, the INA should minimize noise, have high input impedance, and offer excellent common-mode rejection, which minimizes interference from surrounding noise. It also needs stable gain and low drift to ensure that the signal stays accurate over time and across temperature changes. Since the INA receives signals from electrodes attached to the patient, safety features such as electrical isolation and input protection are very important. For wearable biomedical devices, keeping power consumption low is also important to preserve battery life. Meeting these requirements lead to clean, accurate signals, which ensures reliable monitoring and accurate diagnosis.
@@ -22,7 +22,7 @@ INAs are used in many types of medical devices that measure the electrical physi
 
 <img width="634" height="300" alt="Screenshot 2025-11-06 at 3 27 16 PM" src="https://github.com/user-attachments/assets/5e59e24f-3187-4aa7-853f-fe5e996dc79f" />
 
-> Figure 2: Example ECG circuit using an INA.
+> Example ECG circuit using an INA.
 
 ## Circuit Implementation Considerations
 When using INAs in medical devices, the circuit must be designed carefully to keep the signal clear and stable. Because noise from power lines or motion is hard to avoid, low pass and high pass filters are used to help reduce these effects. Proper shielding and grounding also help reduce external electrical noise. The gain of the INA is usually set with resistors so that the signal strength can be accurately controlled. Some designs include calibration circuits to make sure measurements stay consistent over time. In some biomedical devices, many integrated circuits combine the INA, low pass and high pass filters, and analog-to-digital converters (ADCs) on a single chip. 
