@@ -148,5 +148,3 @@ NIST FIPS 203 & 204, “ML-KEM (Kyber) & ML-DSA (Dilithium) Post-Quantum Standar
 https://tridenstechnology.com/generations-of-mobile-networks/
 
 https://www.fierce-network.com/sponsored/6g-will-make-ubiquitous-cellular-connectivity-reality![alt](url)
-<img width="620" height="305" alt="6g" src="https://github.com/user-attachments/assets/484cf532-f87c-479a-8304-4a80c711f31d" />
-<img width="789" height="423" alt="1g-5g" src="https://github.com/user-attachments/assets/f7c1f7af-05dd-4704-bd3a-996e21daca49" />
