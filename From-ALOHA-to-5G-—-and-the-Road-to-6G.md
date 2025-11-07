@@ -15,7 +15,8 @@ The catch: when many users try at once, collisions rise quickly. That’s fine f
 
 Across these generations the theme is clear: less randomness, more orthogonality and spatial engineering.
 
-![Mobile Networks Evolution: 1G to 5G](./1g-5g.png)
+<img width="789" height="423" alt="1g-5g" src="https://github.com/user-attachments/assets/2c26e2cb-ae59-4014-a448-e962fb261454" />
+
 ## Where ALOHA still shows up in 5G
 
 Even the most coordinated system needs a first handshake:
@@ -36,7 +37,8 @@ In short, 5G turned the RAN + core into a programmable platform with beams, slic
 
 ## 6G: What's likely next
 
-![6G Network Vision](./6g.png)
+<img width="620" height="305" alt="6g" src="https://github.com/user-attachments/assets/46db6d91-2fad-4384-9c7e-0d67b6e4a028" />
+
 
 Standards aren't set yet, but the research community and industry roadmaps are converging on a handful of bets:
 
