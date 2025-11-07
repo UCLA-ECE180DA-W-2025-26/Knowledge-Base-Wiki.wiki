@@ -50,4 +50,16 @@ Next-generation quantum sensors will be smaller and more versatile. Chip-scale a
 
 All in all, quantum sensors allow us to measure physical quantities with unprecedented precision. They help us navigate without satellites, diagnose diseases earlier, detect natural resources without drilling, and monitor environmental hazards. As these technologies mature, they will make our world safer and smarter.
 
+### References
 
+[1] BlueQubit. Quantum Sensing. [Online]. Available: https://www.bluequbit.io/quantum-sensing
+
+[2] Advanced Technology Academic Research Center (ATARC). Demystifying the Capabilities of Quantum Technologies Available Today and in the Future. [Online]. Available: https://atarc.org/wp-content/uploads/2024/07/demystifying-the-capabilities-of-quantum-technologies-available-today-and-in-the-future.docx-3.pdf
+
+[3] National Quantum Coordination Office. Bringing Quantum Sensors to Fruition. [Online]. Available: https://www.quantum.gov/wp-content/uploads/2022/03/BringingQuantumSensorstoFruition.pdf
+
+[4] Izak Scientific. What Makes Quantum Sensing So Special? [Online]. Available: https://izakscientific.com/what-makes-quantum-sensing-so-special/
+
+[5] IEEE Spectrum. Introducing the World’s Most Precise Clock. [Online]. Available: https://spectrum.ieee.org/introducing-the-worlds-most-precise-clock
+
+[6] Quantum Atlas, University of Maryland. Entanglement. [Online]. Available: https://quantumatlas.umd.edu/entry/entanglement/
