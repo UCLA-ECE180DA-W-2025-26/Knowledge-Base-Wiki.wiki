@@ -5,12 +5,18 @@ Edge AI refers to running artificial intelligence models directly on devices tha
 The core idea is simple: bring the computation closer to the data so devices can respond faster and depend less on distant servers. As connected devices continue to grow in number, this local form of intelligence is becoming an important part of how modern systems are built.
 
 ## What Edge AI Means
-The more formal description is as follows “edge AI is the deployment of AI applications in devices throughout the physical world… because the AI computation is done near the user at the edge of the network, close to where the data is located, rather than centrally in a cloud computing facility or private data centre.” In plain terms, edge AI means that the model runs on the same device, or a nearby device, that gathers the data. This can include sensors, smart cameras, phones, small industrial controllers, or local gateways. Instead of relying entirely on remote servers, these systems process information nearby and give immediate results. Edge AI is often discussed alongside edge computing, the broader idea of placing computing resources closer to data sources to reduce delay and ease network traffic. 
+The more formal description is as follows “edge AI is the deployment of AI applications in devices throughout the physical world… because the AI computation is done near the user at the edge of the network, close to where the data is located, rather than centrally in a cloud computing facility or private data centre.” 
+
+In plain terms, edge AI means that the model runs on the same device, or a nearby device, that gathers the data. This can include sensors, smart cameras, phones, small industrial controllers, or local gateways. Instead of relying entirely on remote servers, these systems process information nearby and give immediate results. Edge AI is often discussed alongside edge computing, the broader idea of placing computing resources closer to data sources to reduce delay and ease network traffic. 
 
 ## How Edge AI Works
 Here’s a breakdown of the typical lifecycle and architecture of an edge AI system:
 
+
+![Lifecycle of an edge AI application (source: NVIDIA)](https://blogs.nvidia.com/wp-content/uploads/2022/02/edge-ai-workflow.png)
+
 Lifecycle of an edge AI application (source: NVIDIA)
+
 
 ### Model Training (Cloud or Central)
 Most AI models are still trained in large data centers because the process requires strong hardware and large datasets. Data scientists gather data, train deep neural networks (or other models), tune hyperparameters, and validate accuracy and robustness. After the model is trained and tested, it is packaged so that a device can run it efficiently.
@@ -46,8 +52,11 @@ Edge AI brings a range of benefits that are transforming industries and improvin
 
 ## Use Cases of Edge AI
 
+![some examples of edge AI (source: murata)](https://article.murata.com/sites/default/files/static/ja-jp/images/article/what-is-edge-ai/img-0002.jpg)
+
 some examples of edge AI (source: murata)
-AI is the most powerful technology force of our time. We’re now at a time where AI is revolutionizing the world’s largest industries. Therefore, edge AI appears in many industrial and consumer domains. Some prominent examples afe as follows.
+
+AI is the most powerful technology force of our time. We’re now at a time where AI is revolutionizing the world’s largest industries. Therefore, edge AI appears in many industrial and consumer domains. Some prominent examples are as follows.
 
 * Manufacturing & Predictive Maintenance: Sensors on machinery detect anomalies and predict failures before downtime occurs.
 * Healthcare and Medical Devices: Devices perform imaging, patient monitoring, or surgical assistance locally with low latency.
@@ -57,7 +66,10 @@ AI is the most powerful technology force of our time. We’re now at a time wher
 
 ## Edge AI vs. Cloud AI
 
+![Elements of Edge AI and Cloud AI systems (source: swissbit)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlpE9Zaw18sVF8ZMgqtCfltBpR78yY4qOpUg&s)
+
 Elements of Edge AI and Cloud AI systems (source: swissbit)
+
 Many may confuse edge AI with Cloud AI. In fact, they are very different. Cloud AI processes data in centralized data centers, allowing large and complex models to run at scale, but it depends on strong network connectivity and can introduce latency. Edge AI processes data locally on devices, enabling faster responses and reducing bandwidth use, though it is limited by device size and computing capacity.
 
 | **Feature** | **Edge AI** | **Cloud AI** |
@@ -83,7 +95,10 @@ Edge AI is powerful, but not without trade-offs and technical hurdles:
 
 ## The Future of Edge AI
 
+![Edge AI Market (source: GVS)](https://www.grandviewresearch.com/static/img/research/edge-ai-market.webp)
+
 Edge AI Market (source: GVS)
+
 The future of edge AI is closely tied to its rapid economic growth. Many industries now need fast, local data processing, and this demand is strongest in healthcare, manufacturing, and telecommunications. These fields benefit directly from analyzing information at the source. In healthcare, for instance, edge AI supports remote patient monitoring by processing readings on the device itself, which helps clinicians respond more quickly.
 
 Market studies help show the scale of this growth. The global edge AI market was valued at USD 20.78 billion in 2024 and is expected to rise to USD 66.47 billion by 2030, with a Compound Annual Growth Rate of 21.7 percent. Data from 2024 also indicates that North America held the largest share at 37.7 percent, reflecting its early investment in this area. Hardware remains the dominant segment, making up 52.76 percent of total revenue, since many devices depend on dedicated processors and accelerators. The IT and Telecom sector is the leading application area with 21.1 percent of the market, as these industries supply the core communication and computing systems that edge AI depends on.
