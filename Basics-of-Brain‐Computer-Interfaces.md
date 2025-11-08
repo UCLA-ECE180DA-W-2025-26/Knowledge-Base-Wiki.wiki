@@ -16,7 +16,7 @@ Together, these studies demonstrated how conditioning of brain activity could me
 
 # Types of Brain-Computer Interfaces
 
-Brain-Computer Interfaces are divided into two main categories based on the way neural activities are recorded: invasive and non-invasive.
+Brain-Computer Interfaces are divided into two main categories based on the way neural activities are recorded: non-invasive and invasive.
 
 ## Non-invasive
 
