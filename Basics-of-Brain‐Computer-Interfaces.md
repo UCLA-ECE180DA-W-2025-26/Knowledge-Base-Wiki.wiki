@@ -18,15 +18,15 @@ Together, these studies demonstrated how conditioning of brain activity could me
 
 Brain-Computer Interfaces are divided into two main categories based on the way neural activities are recorded: invasive and non-invasive.
 
-## Invasive
-
-Invasive systems involve surgically implanted electrodes near target neurons on the cortex or deep brain structures. Some popular examples include electrocorticography (ECoG), which utilizes electrodes placed directly on the surface of the brain, and microelectrode arrays (MEA), which are implanted into neural tissue to record activity at the cellular level. Invasive BCIs offer a much higher signal-to-noise ratio than non-invasive BCIs. They also provide accurate targeting of certain cortical and subcortical areas. However, there is more risk involved, as invasive BCIs require a surgical operation and make it difficult to repair hardware once the system is implanted.
-
-There are two classes of invasive BCI systems: those that use the brain to control external signals, and those that use external signals to modulate the brain. The first class involving “control by the brain” is beneficial for patients with brain injury or strokes, as they can move robotic arms or communicate letters for functional compensation. The other class involving “modulation of the brain” helps those with neurological disorders such as Parkinson’s, as they can develop techniques to combat progressively worsening brain diseases and potentially reconstruct sensory functioning.
-
 ## Non-invasive
 
 Non-invasive BCIs collect brain activity without requiring surgery. The most popular form of non-invasive systems utilize electroencephalography (EEG), which measures electrical activity by placing electrodes onto the scalp. They are mainly used to assist people with physical disabilities, such as for controlling a wheelchair or communicating letters. The general public more often uses non-invasive BCIs, as they are more accessible and inexpensive. However, they don’t offer fine-grained signal isolation like invasive systems do.
+
+## Invasive
+
+Invasive systems involve surgically implanted electrodes near target neurons on the cortex or deep brain structures. Some popular examples include electrocorticography (ECoG), which utilizes electrodes placed directly on the surface of the brain, and microelectrode arrays (MEA), which are implanted into neural tissue to record activity at the cellular level. Invasive BCIs offer a much higher signal-to-noise ratio than non-invasive BCIs. They also provide accurate targeting of certain cortical and subcortical areas. However, there is more risk involved, as invasive BCIs require a surgical operation and make it difficult to repair hardware for implanted systems.
+
+There are two classes of invasive BCI systems: those that use the brain to control external signals, and those that use external signals to modulate the brain. The first class involving “control by the brain” is beneficial for patients with brain injury or strokes, as they can move robotic arms or communicate letters for functional compensation. The other class involving “modulation of the brain” helps those with neurological disorders such as Parkinson’s; these techniques combat progressively worsening brain diseases and potentially reconstruct sensory functioning.
 
 <p align="center">
   <img src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5b2f/7824107/ba85d4ccd8b7/brainsci-11-00043-g004.jpg?as=webp" alt="BCI diagram">
