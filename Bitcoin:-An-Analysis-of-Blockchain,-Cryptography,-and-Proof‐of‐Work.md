@@ -26,7 +26,7 @@ source: https://www.athena-alpha.com/mempool/
 
 We have two main pieces: the private key and the public key pair. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
 
 source: https://www.sectigo.com/resource-library/how-digital-signatures-work
 
@@ -41,7 +41,9 @@ source:https://www.bankrate.com/investing/what-is-bitcoin-mining/
 
 The puzzle to be solved isn’t really a puzzle, it is more of a pure guessing game. The miner runs all the data from the block header through SHA-256 a cryptographic function to produce a hash, and the puzzle is to find a hash that is less than the difficulty target. Where the miner tries millions of nonces per second or more until it finds a hash less than the target value, where there is no predictable or observable pattern at all between the nonce and the hash output.
 
+<img width="313" height="161" alt="image" src="https://github.com/user-attachments/assets/76ed6dbc-d7bb-42f8-a628-6659bdb3740f" />
 
+source: https://cheapsslsecurity.com/p/what-is-the-sha-2-sha256-hashing-algorithm/
 
 ## Deep Dive on a Single Bitcoin Exchange
 
