@@ -47,3 +47,10 @@ Finally, the systems translate these signals into physical or digital actions. T
 # Conclusion
 
 Technology for Brain–Computer Interfaces (BCIs) has advanced rapidly from experimental neurophysiological studies to powerful tools. What once began as basic attempts to measure and translate brain activity has evolved into systems capable of restoring many functions to individuals with disabilities or neurological diseases. BCIs now enable users to navigate digital environments and interact directly with technology through thought alone. As research continues to refine signal decoding and improve real-time responsiveness, BCIs stand poised to transform not only rehabilitation but also the very nature of how humans connect with the digital world.
+
+# References
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7824107/
+- https://cumming.ucalgary.ca/research/pediatric-bci/bci-program/what-bci
+- https://www.nature.com/articles/nrneurol.2016.113
+- https://www.sciencedirect.com/topics/mathematics/kalman-filtering
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3304110/?utm_source=chatgpt.com
