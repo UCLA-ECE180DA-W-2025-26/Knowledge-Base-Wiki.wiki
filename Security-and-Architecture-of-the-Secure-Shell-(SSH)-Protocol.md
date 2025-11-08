@@ -28,7 +28,7 @@ The SSH protocol achieves encryption and authentication through a process called
 
 SSH also provides confidentiality by encrypting all transmitted data and integrity through message authentication codes that verify each packet. Beyond security, SSH enhances operational efficiency by enabling remote automation, scripting, and secure backups. It supports agent forwarding and key caching, allowing developers and administrators to authenticate to multiple systems without repeatedly entering credentials.
 # Conclusion
-Overall, SSH remains one of the most reliable security protocols in use today, and it has become a fundamental model for secure remote communication, software deployment, and cloud infrastructure management. Its layered design and cryptographic foundations make it adaptable to evolving security standards and new network technologies. As organizations increasingly rely on remote and automated systems, SSH continues to assist in maintaining confidentiality and trust in digital communications by ensuring secure access, integrity, and accountability.
+SSH remains one of the most reliable security protocols in use today, and it has become a fundamental model for secure remote communication, software deployment, and cloud infrastructure management. Its layered design and cryptographic foundations make it adaptable to evolving security standards and new network technologies. As organizations increasingly rely on remote and automated systems, SSH continues to assist in maintaining confidentiality and trust in digital communications by ensuring secure access, integrity, and accountability.
 
 ## References
 https://datatracker.ietf.org/doc/html/rfc4253#section-1
