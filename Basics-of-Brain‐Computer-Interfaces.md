@@ -20,13 +20,11 @@ Brain-Computer Interfaces are divided into two main categories based on the way 
 
 ## Non-invasive
 
-Non-invasive BCIs collect brain activity without requiring surgery. The most popular form of non-invasive systems utilize electroencephalography (EEG), which measures electrical activity by placing electrodes onto the scalp. They are mainly used to assist people with physical disabilities, such as for controlling a wheelchair or communicating letters. The general public more often uses non-invasive BCIs, as they are more accessible and inexpensive. However, they don’t offer fine-grained signal isolation like invasive systems do.
+Non-invasive BCIs collect brain activity without requiring surgery. The most popular form of non-invasive systems utilizes electroencephalography (EEG), which measures electrical activity by placing electrodes onto the scalp. They are widely used due to their accessibility and low cost, though they lack the fine-grained signal precision of invasive systems.
 
 ## Invasive
 
-Invasive systems involve surgically implanted electrodes near target neurons on the cortex or deep brain structures. Some popular examples include electrocorticography (ECoG), which utilizes electrodes placed directly on the surface of the brain, and microelectrode arrays (MEA), which are implanted into neural tissue to record activity at the cellular level. Invasive BCIs offer a much higher signal-to-noise ratio than non-invasive BCIs. They also provide accurate targeting of certain cortical and subcortical areas. However, there is more risk involved, as invasive BCIs require a surgical operation and make it difficult to repair hardware for implanted systems.
-
-There are two classes of invasive BCI systems: those that use the brain to control external signals, and those that use external signals to modulate the brain. The first class involving “control by the brain” is beneficial for patients with brain injury or strokes, as they can move robotic arms or communicate letters for functional compensation. The other class involving “modulation of the brain” helps those with neurological disorders such as Parkinson’s; these techniques combat progressively worsening brain diseases and potentially reconstruct sensory functioning.
+Invasive systems involve surgically implanted electrodes near target neurons on the cortex or deep brain structures. Some popular examples include electrocorticography (ECoG), which places electrodes directly on the surface of the brain, and microelectrode arrays (MEA), which are implanted into neural tissue to record activity at the cellular level. Invasive BCIs offer a much higher signal-to-noise ratio and can target specific cortical and subcortical regions, but they carry higher medical risk and are harder to maintain or repair.
 
 <p align="center">
   <img src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5b2f/7824107/ba85d4ccd8b7/brainsci-11-00043-g004.jpg?as=webp" alt="BCI diagram">
@@ -46,7 +44,15 @@ Finally, the systems translate these signals into physical or digital actions. T
 
 # Conclusion
 
-Technology for Brain–Computer Interfaces (BCIs) has advanced rapidly from experimental neurophysiological studies to powerful tools. What once began as basic attempts to measure and translate brain activity has evolved into systems capable of restoring many functions to individuals with disabilities or neurological diseases. BCIs now enable users to navigate digital environments and interact directly with technology through thought alone. As research continues to refine signal decoding and improve real-time responsiveness, BCIs stand poised to transform not only rehabilitation but also the very nature of how humans connect with the digital world.
+Technology for Brain–Computer Interfaces (BCIs) has advanced rapidly from experimental neurophysiological studies to powerful tools. BCI applications now range from communication aids and motor prosthetics to treatments for neurological disorders. Non-invasive BCIs often assist individuals with physical disabilities, allowing them to control wheelchairs or select letters for communication. On the other hand, invasive systems provide precise control and modulation, such as restoring movement after brain injury or alleviating symptoms of Parkinson’s disease.
+
+Other current and prospective uses of BCIs include:
+- Control of computers and smart homes
+- AR/VR experiences of gaming and design
+- Monitors of focus or fatigue
+- Brain-to-text and Brain-to-speech translation
+
+BCIs now enable users to navigate digital environments and interact directly with technology through thought alone. As research continues to refine signal decoding and improve real-time responsiveness, BCIs stand poised to transform not only rehabilitation but also the very nature of how humans connect with the digital world.
 
 # References
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7824107/
