@@ -28,6 +28,8 @@ Invasive systems involve surgically implanted electrodes near target neurons on 
 
 <p align="center">
   <img src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5b2f/7824107/ba85d4ccd8b7/brainsci-11-00043-g004.jpg?as=webp" alt="BCI diagram">
+  <br>
+  <em>Figure 1. Types of BCI sensors arranged by level of invasiveness, ranging from non-invasive (fMRI, fNIRS, EEG) to invasive (ECoG and implanted electrodes).</em>
 </p>
 
 # Technology
@@ -40,6 +42,8 @@ Finally, the systems translate these signals into physical or digital actions. T
 
 <p align="center">
   <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnrneurol.2016.113/MediaObjects/41582_2016_Article_BFnrneurol2016113_Fig1_HTML.jpg?as=webp" alt="BCI diagram">
+  <br>
+  <em>Figure 2. Overview of the signal processing and decoding workflow in Brain–Computer Interfaces (BCIs).</em>
 </p>
 
 # Conclusion
