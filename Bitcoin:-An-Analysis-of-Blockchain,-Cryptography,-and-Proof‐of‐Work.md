@@ -26,7 +26,7 @@ source: https://www.athena-alpha.com/mempool/
 
 We have two main pieces: the private key and the public key pair. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
 
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
 
 source: https://www.sectigo.com/resource-library/how-digital-signatures-work
 
