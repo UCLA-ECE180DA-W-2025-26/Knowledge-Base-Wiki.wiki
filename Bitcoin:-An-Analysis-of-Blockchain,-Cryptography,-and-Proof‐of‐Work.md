@@ -26,6 +26,9 @@ At Bitcoin's core is the Proof-of-Work (PoW) system, a competitive lottery for m
 
 The puzzle to be solved isn’t really a puzzle, it is more of a pure guessing game. The miner runs all the data from the block header through SHA-256 a cryptographic function to produce a hash, and the puzzle is to find a hash that is less than the difficulty target. Where the miner tries millions of nonces per second or more until it finds a hash less than the target value, where there is no predictable or observable pattern at all between the nonce and the hash output.
 
+<img width="288" height="175" alt="image" src="https://github.com/user-attachments/assets/3b2d601d-09d1-4e23-b0f4-3c1465a411b5" />
+https://crypto.com/en/university/what-is-blockchain-consensus
+
 ## Deep Dive on a Single Bitcoin Exchange
 
 A deep dive into what exactly happens when a bitcoin transaction happens. Let’s say we have two characters Brock Chainey and Professor Shoarinejad. Let’s say Brock wants to send a singular bitcoin to Professor. Brock's wallet and uses his private key to create a digital signature, proving ownership and authorizing the transaction. This is broadcast to the network, where nodes validate the signature using Brock's public key and confirm he has sufficient funds.
