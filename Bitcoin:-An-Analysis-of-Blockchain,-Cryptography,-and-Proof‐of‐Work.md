@@ -12,22 +12,36 @@ Bitcoin, for example, has no single authority, the network is run by thousands o
 
 The blockchain is essentially a digital ledger or a database that is shared and synchronized across a network of computers. Each block makes up a sort of a page of a ledger book, describing values and transactions based on the digital currency. Each block is chained to the next meaning that the link structure is immutable. 
 
+<img width="288" height="175" alt="image" src="https://github.com/user-attachments/assets/3b2d601d-09d1-4e23-b0f4-3c1465a411b5" />
+
+source: https://crypto.com/en/university/what-is-blockchain-consensus
+
 The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. This creates a domino effect and as we see later on this will require a mining of all the following blocks. Blockchain is essentially just the technology that allows bitcoin to be built as it stores all the essential information for bitcoin. 
+
+<img width="282" height="179" alt="image" src="https://github.com/user-attachments/assets/59defeae-7214-4d26-9f24-8ebdf30e9403" />
+
+source: https://www.athena-alpha.com/mempool/
 
 ## Cryptography 
 
 We have two main pieces: the private key and the public key pair. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
+
+<img width="2216" height="1054" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
+
+source: https://www.sectigo.com/resource-library/how-digital-signatures-work
 
 
 ## Proof of Work System 
 
 At Bitcoin's core is the Proof-of-Work (PoW) system, a competitive lottery for miners. Miners first bundle new, unconfirmed transactions from the "mempool" into a candidate block. They then assemble a "block header" containing a Merkle Root (a hash of all transactions), the previous block's hash, a timestamp, a nonce (a changeable number), and the current difficulty target.
 
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/2a31c871-d8ea-469c-a917-f3c725e51250" />
+
+source:https://www.bankrate.com/investing/what-is-bitcoin-mining/
 
 The puzzle to be solved isn’t really a puzzle, it is more of a pure guessing game. The miner runs all the data from the block header through SHA-256 a cryptographic function to produce a hash, and the puzzle is to find a hash that is less than the difficulty target. Where the miner tries millions of nonces per second or more until it finds a hash less than the target value, where there is no predictable or observable pattern at all between the nonce and the hash output.
 
-<img width="288" height="175" alt="image" src="https://github.com/user-attachments/assets/3b2d601d-09d1-4e23-b0f4-3c1465a411b5" />
-https://crypto.com/en/university/what-is-blockchain-consensus
+
 
 ## Deep Dive on a Single Bitcoin Exchange
 
