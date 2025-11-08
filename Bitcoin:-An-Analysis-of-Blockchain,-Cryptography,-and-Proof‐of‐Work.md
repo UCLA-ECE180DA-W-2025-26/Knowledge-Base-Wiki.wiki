@@ -1,0 +1,55 @@
+## Introduction
+
+Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that.
+
+## Context of Cryptocurrency
+
+Cryptocurrency was born out of a deep distrust of the traditional financial system, especially after the 2008 global financial crisis. It allows for a decentralized currency that eliminates the need for trusted third party sources such as banks and governments. 
+
+Bitcoin, for example, has no single authority, the network is run by thousands of independent computers or nodes all around the world, where each computer has its own identical copy of the public ledger. This public and shared ledger is called the blockchain. Another perk of the shared massive network is its security. This massive, decentralized network is also highly secure; corrupting it would require simultaneously hacking a majority of its computers, an almost impossible feat.
+
+## Blockchain
+
+The blockchain is essentially a digital ledger or a database that is shared and synchronized across a network of computers. Each block makes up a sort of a page of a ledger book, describing values and transactions based on the digital currency. Each block is chained to the next meaning that the link structure is immutable. 
+
+The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. This creates a domino effect and as we see later on this will require a mining of all the following blocks. Blockchain is essentially just the technology that allows bitcoin to be built as it stores all the essential information for bitcoin. 
+
+## Cryptography 
+
+We have two main pieces: the private key and the public key pair. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
+
+
+## Proof of Work System 
+
+At Bitcoin's core is the Proof-of-Work (PoW) system, a competitive lottery for miners. Miners first bundle new, unconfirmed transactions from the "mempool" into a candidate block. They then assemble a "block header" containing a Merkle Root (a hash of all transactions), the previous block's hash, a timestamp, a nonce (a changeable number), and the current difficulty target.
+
+
+The puzzle to be solved isn’t really a puzzle, it is more of a pure guessing game. The miner runs all the data from the block header through SHA-256 a cryptographic function to produce a hash, and the puzzle is to find a hash that is less than the difficulty target. Where the miner tries millions of nonces per second or more until it finds a hash less than the target value, where there is no predictable or observable pattern at all between the nonce and the hash output.
+
+## Deep Dive on a Single Bitcoin Exchange
+
+A deep dive into what exactly happens when a bitcoin transaction happens. Let’s say we have two characters Brock Chainey and Professor Shoarinejad. Let’s say Brock wants to send a singular bitcoin to Professor. Brock's wallet and uses his private key to create a digital signature, proving ownership and authorizing the transaction. This is broadcast to the network, where nodes validate the signature using Brock's public key and confirm he has sufficient funds.
+Valid transactions are added to the memory pool or the “mempool”, the waiting room of all the valid, unconfirmed transactions. From here Bitcoin miners see the transactions in the mempool, and builds up the candidate block where they must win a Proof-Of-Work puzzle allowing them to add it to the blockchain, where the miner that successfully adds it to the blockchain and links it to the prior block receives compensation (in the form of newly created bitcoin, known as the 'block reward,' and all the transaction fees from the block).
+
+When Brock's transaction is included in a block, it has one confirmation. Each subsequent block adds another confirmation. After six confirmations (which takes roughly 60 minutes), the transaction is considered computationally irreversible. The public ledger is now updated, and Professor officially has the Bitcoin.
+
+## Security of Bitcoin 
+
+At the core of bitcoin’s security is the longest chain. Let’s now say that Brock is a bad actor and wants to trick the Professor into thinking he received his bitcoin on the network.
+
+To make this happen Brock will broadcast a real transaction of sending the bitcoin to the professor and the honest network will continue to mine including the valid transformation, and once the blockchain reaches 6 confirmations we know that it is valid. However, at the same time let’s say Brock creates a parallel blockchain without the transaction. 
+
+To succeed, Brock needs over 51% of the network's entire computing power. This would allow his secret chain to eventually grow longer than the honest chain. He could then broadcast his longer chain, and the network would be forced to accept it as the new truth, erasing the original transaction.
+
+However, when we think about this for this to happen Brock would need 51% of all the computing power, called the 51% attack. But this would cost billions of dollars of compute and millions of dollars of energy, completely infeasible. Additionally, if this attack is successful, bitcoin would lose all value and so would that hacker so there would be no incentive either. 
+
+## References
+
+https://www.blockpit.io/en-us/blog/how-does-bitcoin-work#:~:text=Creation%20of%20Digital%20Signatures%3A%20When,the%20owner%20who%20sent%20it.
+
+https://www.coinbase.com/learn/crypto-glossary/what-is-a-51-percent-attack-and-what-are-the-risks
+
+https://www.pluralsight.com/resources/blog/guides/the-cryptography-of-bitcoin
+
+https://www.coinbase.com/learn/crypto-basics/what-is-proof-of-work-or-proof-of-stake
+
