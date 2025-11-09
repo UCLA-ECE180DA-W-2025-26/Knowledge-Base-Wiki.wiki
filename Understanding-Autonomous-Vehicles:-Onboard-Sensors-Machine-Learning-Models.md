@@ -3,16 +3,32 @@ Autonomous vehicles have gained significant prominence in recent years in the fo
 # Levels of Autonomy
 Before learning how autonomous vehicles use sensors and AI, the level of autonomy is important to understand when it comes to these vehicles.
 
-For autonomous vehicles, level 0 means no automation, level 1 means a single automated system such as steering or cruise control, and level 2 means the vehicle can control both steering and accelerating but a human sits in the driver seat and can take control of the vehicle at any time. Tesla Autopilot currently sits at Level 2 autonomy. Level 3 autonomy is a subtle change but an important one, as it allows the vehicles to make some informed decisions by itself. For example, a vehicle can decide to move past a slow-moving vehicle. They still, like level 2, require human override. Level 4 autonomy is when no human override is required and vehicles can operate by themselves in their domains. Waymo and other self-driving taxi services fall in this domain. The final level for autonomous vehicles is 5, and the main difference from level 4 is that they can be driven in any environment without designated zones.
+For autonomous vehicles, level 0 means no automation, level 1 means a single automated system such as steering or cruise control, and level 2 means the vehicle can control both steering and accelerating but a human sits in the driver seat and can take control of the vehicle at any time. Tesla Autopilot currently sits at Level 2 autonomy. Level 3 autonomy is a subtle change but an important one, as it allows the vehicles to make some informed decisions by itself. For example, a vehicle can decide to move past a slow-moving vehicle. They still, like level 2, require human override. Level 4 autonomy is when no human override is required and vehicles can operate by themselves in their domains. Waymo and other self-driving taxi services fall in this domain. The final level for autonomous vehicles is 5, and the main difference from level 4 is that they can be driven in any environment without designated zones. Currently, no autonomous vehicle created has achieved level 5 autonomy.
 # Sensors
-For autonomous vehicles gather data to perceive their surroundings, they use different onboard sensors, including LiDAR, RADAR, cameras, ultrasonic sensors, and FPS/GPNSS.
+Now, sensors are an important component for autonomous vehicles. For autonomous vehicles gather data to perceive their surroundings, they use different onboard sensors, including LiDAR, RADAR, cameras, ultrasonic sensors, and FPS/GPNSS, in tandem to get a complete picture. 
 
-LiDAR essentially works with a small laser pointing at a surface and measuring the time it takes for that laser to return.
+LiDAR works with a small laser pointing at a surface and measuring the time it takes for that laser to return. It can then calculate the distance from the source to a point by multiplying the time elapsed by the speed of the light and dividing by 2 for the distance to and from. This is then repeated by millions of different lasers to get an accurate view from around the source. The image below shows how LiDAR is used in an autonomous vehicle to create a map of objects around the car.
+
+![alt](https://www.yellowscan.com/wp-content/uploads/2025/06/1_vrB0Jrbt4Sjhkw2g_ZOqhA.webp)
+
+RADAR works by sending out brief pulses of radio waves and calculating the the amount of time it takes for that pulse to hit an object and return to determine the distance to a point. While it sounds similar to LiDAR, one important aspect of RADAR is that it can determine velocity of an object as the pulse it sends shifts once it hits an object, which can be used to determine the velocity. This is incredibly useful for autonomous vehicles that need to keep track of other vehicles on the road, with constant shifting velocities.
+
+Ultrasonic sensors, similar to RADAR and LiDAR, send out a wave, this time a sound wave, at a high frequency that humans can't hear, and calculate the distance to a point by seeing the time it takes for that wave to hit the point and return. Overall, best in low-speed environments like parking lots and are much more-cost effective than LiDAR.
+
+
+
 
 # Understanding how AI chooses to make decisions
+Using the data from the sensors in self-driving cars, machine learning models are used to identify the objects within the view of a car in real-time. To classify objects accurately, models rely on large datasets collected from real-world environments.
+
 # Ethical Issues
-One of the biggest issues relating to autonomous vehicles is the ethical component.
+As AI makes choices for self-driving cars, one of the biggest ethical issues comes along.
 # Conclusion
 # References
-https://www.yellowscan.com/knowledge/how-does-lidar-work/
-https://www.synopsys.com/blogs/chip-design/autonomous-driving-levels.html
+[https://www.yellowscan.com/knowledge/how-does-lidar-work/](https://www.yellowscan.com/knowledge/how-does-lidar-work/)
+
+[https://www.synopsys.com/blogs/chip-design/autonomous-driving-levels.html](https://www.synopsys.com/blogs/chip-design/autonomous-driving-levels.html)
+
+[https://www.noaa.gov/jetstream/doppler/how-radar-works](https://www.noaa.gov/jetstream/doppler/how-radar-works)
+
+[https://caradas.com/understanding-ultrasonic-sensors-in-cars/](https://caradas.com/understanding-ultrasonic-sensors-in-cars/)
