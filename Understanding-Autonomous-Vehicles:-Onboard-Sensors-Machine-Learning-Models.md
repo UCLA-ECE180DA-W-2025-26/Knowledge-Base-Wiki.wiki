@@ -11,19 +11,23 @@ LiDAR works with a small laser pointing at a surface and measuring the time it t
 
 ![alt](https://www.yellowscan.com/wp-content/uploads/2025/06/1_vrB0Jrbt4Sjhkw2g_ZOqhA.webp)
 
+Cameras in self-driving cars provide detailed visual information, allowing for quick object recognition.
+
 RADAR works by sending out brief pulses of radio waves and calculating the the amount of time it takes for that pulse to hit an object and return to determine the distance to a point. While it sounds similar to LiDAR, one important aspect of RADAR is that it can determine velocity of an object as the pulse it sends shifts once it hits an object, which can be used to determine the velocity. This is incredibly useful for autonomous vehicles that need to keep track of other vehicles on the road, with constant shifting velocities.
 
 Ultrasonic sensors, similar to RADAR and LiDAR, send out a wave, this time a sound wave, at a high frequency that humans can't hear, and calculate the distance to a point by seeing the time it takes for that wave to hit the point and return. Overall, best in low-speed environments like parking lots and are much more-cost effective than LiDAR. IMUs are typically used in autonomous vehicles to measure their linear acceleration and angular rate with an accelerometer and gyroscope. This helps as IMUs give constant real-time data on a vehicle's motion and orientation and are helpful when GNSS data is unreliable like in tunnels. GNSS helps self-driving cars in locating exactly where they are in a global position.
 
-Overall, all these sensors work in tandem to provide data for autonomous vehicles to work with. For example, LiDAR, RADAR, and camera provide perception of the vehicle while GNSS and IMU provide localization of the vehicle.
+Overall, all these sensors work in tandem to provide data for autonomous vehicles to work with. LiDAR, RADAR, and camera provide perception of the vehicle while GNSS and IMU provide localization of the vehicle. The weaknesses of camera, such as lack of depth perception, is made up by LiDAR, providing precise and unobscured depth perception. Vice versa, LiDAR's weakness of having no form of visibility is made up by camera's detailed visual information.
+
+With the data received from these sensors, the autonomous vehicles need to make sense of it and make a choice.
 
 # Understanding how AI chooses to make decisions
 Using the data from the sensors in self-driving cars, machine learning models are used to identify the objects within the view of a car in real-time. To classify objects accurately, models rely on large datasets collected from real-world environments.
 
 # Challenges
-Although autonomous vehicles are incredibly useful to humans in both convenience and safety, there are a few caveats to consider. First of all, aren't built to operate in heavy snow yet. While this may change in the future, as Waymo's ability to operate in thunderstorms and dust storms has changed, it currently is an issue to look before autonomous vehicles can be viable in every location.
+Although autonomous vehicles are incredibly useful to humans in both convenience and safety, there are a few caveats to consider. First of all, they aren't built to operate in heavy snow yet. While this may change in the future, as Waymo's ability to operate in thunderstorms and dust storms has changed, it currently is an issue to look before autonomous vehicles can be viable in every location.
 
-The other giant challenge revolving autonomous vehicles is the ethical aspect.
+The other giant challenge revolving autonomous vehicles is the ethical aspect. For example, in the instance that damage is not preventable, what choice would the autonomous vehicle make. 
 # References
 [https://www.yellowscan.com/knowledge/how-does-lidar-work/](https://www.yellowscan.com/knowledge/how-does-lidar-work/)
 
