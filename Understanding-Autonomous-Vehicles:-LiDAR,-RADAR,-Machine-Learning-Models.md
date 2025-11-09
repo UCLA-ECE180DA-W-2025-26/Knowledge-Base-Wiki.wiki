@@ -1,6 +1,11 @@
 # Introduction
 # Levels of Autonomy
-# LIDAR and RADAR
+
+# LiDAR and RADAR
+
+
 # Understanding how AI chooses to make decisions
 # Ethical Issues
 # Conclusion
+# References
+
