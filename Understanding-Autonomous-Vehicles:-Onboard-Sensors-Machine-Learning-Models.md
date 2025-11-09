@@ -11,14 +11,11 @@ LiDAR works with a small laser pointing at a surface and measuring the time it t
 
 ![alt](https://www.yellowscan.com/wp-content/uploads/2025/06/1_vrB0Jrbt4Sjhkw2g_ZOqhA.webp)
 
-Cameras...
-
 RADAR works by sending out brief pulses of radio waves and calculating the the amount of time it takes for that pulse to hit an object and return to determine the distance to a point. While it sounds similar to LiDAR, one important aspect of RADAR is that it can determine velocity of an object as the pulse it sends shifts once it hits an object, which can be used to determine the velocity. This is incredibly useful for autonomous vehicles that need to keep track of other vehicles on the road, with constant shifting velocities.
 
 Ultrasonic sensors, similar to RADAR and LiDAR, send out a wave, this time a sound wave, at a high frequency that humans can't hear, and calculate the distance to a point by seeing the time it takes for that wave to hit the point and return. Overall, best in low-speed environments like parking lots and are much more-cost effective than LiDAR. IMUs are typically used in autonomous vehicles to measure their linear acceleration and angular rate with an accelerometer and gyroscope. This helps as IMUs give constant real-time data on a vehicle's motion and orientation and are helpful when GNSS data is unreliable like in tunnels. GNSS helps self-driving cars in locating exactly where they are in a global position.
 
-
-
+Overall, all these sensors work in tandem to provide data for autonomous vehicles to work with. For example, LiDAR, RADAR, and camera provide perception of the vehicle while GNSS and IMU provide localization of the vehicle.
 
 # Understanding how AI chooses to make decisions
 Using the data from the sensors in self-driving cars, machine learning models are used to identify the objects within the view of a car in real-time. To classify objects accurately, models rely on large datasets collected from real-world environments.
@@ -36,4 +33,4 @@ The other giant challenge revolving autonomous vehicles is the ethical aspect.
 
 [https://caradas.com/understanding-ultrasonic-sensors-in-cars/](https://caradas.com/understanding-ultrasonic-sensors-in-cars/)
 
-[(https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving](https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving)
+[https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving](https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving)
