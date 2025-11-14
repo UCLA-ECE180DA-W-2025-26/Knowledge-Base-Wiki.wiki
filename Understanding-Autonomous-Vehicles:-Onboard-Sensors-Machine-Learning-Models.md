@@ -11,9 +11,13 @@ LiDAR works with a small laser pointing at a surface and measuring the time it t
 
 ![alt](https://www.yellowscan.com/wp-content/uploads/2025/06/1_vrB0Jrbt4Sjhkw2g_ZOqhA.webp)
 
-Cameras provide detailed visual information, allowing for quick object recognition. In autonomous vehicles, multiple cameras are used together to create a 360-degree view of the environment. While cameras are the best sensors for accurate visuals of the space around a car, they have limitations in low-visibility environments where they have a hard time sensing objects.
+Cameras provide detailed visual information, allowing for quick object recognition. In autonomous vehicles, multiple cameras are used together to create a 360-degree view of the environment. While cameras are the best sensors for accurate visuals of the space around a car, they have limitations in low-visibility environments where they have a hard time sensing objects. The image below shows how Cameras can be used for quick object recognition when compared to LiDAR.
 
-RADAR works by sending out brief pulses of radio waves and calculating the the amount of time it takes for that pulse to hit an object and return to determine the distance to a point. While it sounds similar to LiDAR, one important aspect of RADAR is that it can determine velocity of an object as the pulse it sends shifts once it hits an object, which can be used to determine the velocity. This is incredibly useful for autonomous vehicles that need to keep track of other vehicles on the road, with constant shifting velocities.
+![alt](https://blogs.nvidia.com/wp-content/uploads/2019/04/ADAS-IMG_0052.jpg)
+
+RADAR works by sending out brief pulses of radio waves and calculating the the amount of time it takes for that pulse to hit an object and return to determine the distance to a point. While it sounds similar to LiDAR, one important aspect of RADAR is that it can determine velocity of an object as the pulse it sends shifts once it hits an object, which can be used to determine the velocity. This is incredibly useful for autonomous vehicles that need to keep track of other vehicles on the road, with constant shifting velocities. The image below shows a comparison of LiDAR, RADAR, and camera and their strengths and weaknesses.
+
+![alt](https://www.hesaitech.com/wp-content/uploads/2023/05/image-21-1024x492-1.png)
 
 Ultrasonic sensors, similar to RADAR and LiDAR, send out a wave, this time a sound wave, at a high frequency that humans can't hear, and calculate the distance to a point by seeing the time it takes for that wave to hit the point and return. Overall, best in low-speed environments like parking lots and are much more-cost effective than LiDAR. IMUs are typically used in autonomous vehicles to measure their linear acceleration and angular rate with an accelerometer and gyroscope. This helps as IMUs give constant real-time data on a vehicle's motion and orientation and are helpful when GNSS data is unreliable like in tunnels. GNSS helps self-driving cars in locating exactly where they are in a global position.
 
