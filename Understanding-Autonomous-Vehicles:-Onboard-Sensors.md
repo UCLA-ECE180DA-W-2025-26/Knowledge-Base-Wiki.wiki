@@ -1,6 +1,6 @@
 # Introduction
 Autonomous vehicles have gained significant prominence in recent years in the form of Tesla and Waymo as popular consumer-grade vehicles. They have increased convenience and safety for the user as they take control away from the user and use AI to make the best choice in any given situation. Using a combination of different sensors to be able to properly assess the environment the vehicle is in and machine learning models to identify and make correct choices in paths to take, autonomous vehicles may take over in the future.
-# What do we mean by autonomus vehicles
+# How sensors are important to autonomous vehicles?
 Before learning how autonomous vehicles use sensors, the level of autonomy is important to understand when it comes to these vehicles.
 
 For autonomous vehicles, level 0 means no automation, level 1 means a single automated system such as steering or cruise control, and level 2 means the vehicle can control both steering and accelerating but a human sits in the driver seat and can take control of the vehicle at any time. Tesla Autopilot currently sits at Level 2 autonomy. Level 3 autonomy is a subtle change that allows vehicles to make some of their own decisions such as overtaking, and Level 4 autonomy means that they can driven in designated zones without restrictions. Finally, Level 5 means that they can be driven in any environment without designated zones.
