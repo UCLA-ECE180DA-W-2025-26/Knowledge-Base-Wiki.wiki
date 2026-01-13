@@ -2,17 +2,17 @@
 
 ### Overview
 
-Quantum sensors measure physical quantities with extreme precision by using quantum mechanics. Classical sensors are limited by thermal noise, material imperfections, and the standard quantum limit. To surpass these limits, quantum sensors use superposition and entanglement. This allows them to detect tiny changes in magnetic and electric fields, acceleration, rotation, and gravity. Applications range from GPS-independent navigation to underground resource mapping, brain imaging and medical diagnostics. Some devices like atomic clocks are commercially deployed, while most others are still in development.
+Quantum sensors measure physical quantities with extreme precision by using quantum mechanics. Classical sensors are limited by thermal noise, material imperfections, and the standard quantum limit. **The standard quantum limit (SQL) refers to the precision bound achievable using classical measurement techniques without quantum entanglement.** To surpass these limits, quantum sensors use superposition and entanglement. This allows them to detect tiny changes in magnetic and electric fields, acceleration, rotation, and gravity. Applications range from GPS-independent navigation to underground resource mapping, brain imaging and medical diagnostics. Some devices like atomic clocks are commercially deployed, while most others are still in development.
 
 ### What Are Quantum Sensors?
 
 Quantum sensors use carefully controlled systems (atoms, ions, photons, or solid-state defects) as their sensing elements. These systems are extremely sensitive because their quantum states, such as energy levels, spin orientation, or phase, change in response to external forces like magnetic or electric fields, gravitational acceleration, or mechanical motion.
 
-Superposition allows a quantum particle to occupy multiple states at once. In a cesium atomic clock, the atom’s ground level splits into two hyperfine states, ∣F=3⟩ and ∣F=4⟩. A single cesium atom can exist in a superposition of these states, meaning it is in a combination of ∣F=3⟩ and ∣F=4⟩ at the same time, while unobserved. An analogy for this is a spinning coin in midair: it is neither fully heads nor fully tails until you catch it. In the same way, the moment you measure the quantum particle, it is forced to collapse to a definite state. When an external magnetic field is applied, the energies of the states of the particle shift slightly, which changes the probabilities of finding the atom in either state. Measuring many atoms many times allows us to extract the field’s strength with extreme precision.
+Superposition allows a quantum particle to occupy multiple states at once. In a cesium atomic clock, the atom’s ground level splits into two hyperfine states, ∣F=3⟩ and ∣F=4⟩. **Hyperfine states differ in the relative orientation of the nucleus and electron spins, which allows precise frequency transitions to be measured.** A single cesium atom can exist in a superposition of these states, meaning it is in a combination of ∣F=3⟩ and ∣F=4⟩ at the same time, while unobserved. An analogy for this is a spinning coin in midair: it is neither fully heads nor fully tails until you catch it. In the same way, the moment you measure the quantum particle, it is forced to collapse to a definite state. When an external magnetic field is applied, the energies of the states of the particle shift slightly, which changes the probabilities of finding the atom in either state. Measuring many atoms many times allows us to extract the field’s strength with extreme precision.
 
-Entanglement provides another advantage. When atoms are entangled, the state of one atom is instantaneously correlated with others, no matter the distance. This correlation reduces random noise in measurements. For N entangled particles, the measurement precision can reach the Heisenberg limit, scaling as 1/N, which is significantly better than the 1/√N scaling of unentangled particles.
+Entanglement provides another advantage. When atoms are entangled, the state of one atom is instantaneously correlated with others, no matter the distance. **This correlation reduces random noise in measurements. For N entangled particles, the measurement precision can reach the Heisenberg limit, scaling as 1/N, which is significantly better than the 1/√N scaling of unentangled particles (the standard quantum limit.**
 
-In practice, atoms are laser-cooled to microkelvin temperatures to minimize thermal motion, then trapped in vacuum using magnetic or optical traps. Lasers, microwaves, or radiofrequency fields manipulate their quantum states, creating superpositions or entanglement as needed. Detection is usually optical, monitoring fluorescence, absorption, or phase shifts that encode the physical quantity being measured. Each step must be precise, because even tiny disturbances can collapse superpositions.
+**To achieve this extreme precision, quantum sensors require careful preparation. Atoms are laser-cooled to microkelvin temperatures to reduce thermal motion and trapped in vacuum using magnetic or optical traps. Lasers, microwaves, or radiofrequency fields manipulate their quantum states to create superpositions or entanglement. Detection is usually optical, monitoring fluorescence, absorption, or phase shifts that encode the physical quantity being measured. Each step must be precise, because even tiny disturbances can collapse superpositions or destroy coherence.**
 
 ### Atomic Clocks
 
@@ -26,7 +26,7 @@ To operate, atoms are laser-cooled near absolute zero and trapped in magnetic or
 
 ### Optical-Lattice Clocks
 
-Recent advances have led us to optical-lattice clocks. Optical-lattice clocks trap thousands of neutral atoms in a lattice of laser light.
+Recent advances have led us to optical-lattice clocks. Optical-lattice clocks trap thousands of neutral atoms in a lattice of laser light. **This lattice allows simultaneous interrogation of many atoms while controlling shifts in energy levels caused by the trapping lasers. At a “magic wavelength,” the energy shifts of both orbitals cancel out, leaving the transition frequency unchanged. This makes the clock more stable and precise than single-atom cesium clocks.**
 
 <p align="left">
   <img src="https://github.com/sophiabeninati-dev/180DA-WarmUp/blob/main/lattice.png?raw=true" width="350">
@@ -38,7 +38,7 @@ Optical clocks operate at much higher frequencies than cesium clocks (hundreds o
 
 ### Why It Matters
 
-These clocks are necessary for GPS, telecommunications, and trading, where nanosecond errors can have large consequences. Their precision also enables fundamental physics experiments like testing whether fundamental constants change over time. Optical-lattice clocks may one day help predict earthquakes and volcanic eruptions or improve underground resource mapping. The development of optical clocks also opens the door to redefining the second, establishing a new international time standard based on optical transitions rather than cesium microwaves. As lasers, vacuum systems, and frequency-comb technologies improve, optical clocks are becoming faster and more practical for real-world applications.
+These clocks are necessary for GPS, telecommunications, and trading, where nanosecond errors can have large consequences. Their precision also enables fundamental physics experiments like testing whether fundamental constants change over time. Optical-lattice clocks may one day help predict earthquakes and volcanic eruptions or improve underground resource mapping. **The development of optical clocks also opens the door to redefining the second, creating a new international time standard based on optical transitions rather than cesium microwaves. This emphasizes why optical clocks are the logical next step in precision timekeeping.**
 
 ### Challenges
 
