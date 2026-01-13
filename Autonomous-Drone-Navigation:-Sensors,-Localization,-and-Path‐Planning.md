@@ -75,7 +75,7 @@ This algorithm focuses on searching the shortest path towards the destination po
 ![alt](https://cdn.educba.com/academy/wp-content/uploads/2024/05/A-star-Algorithm.jpg)
 
 # Conclusion
-Autonomous Drone Navigation incorporates a combination of sensors, mapping, and control algorithms to operate without human intervention. Through different levels of autonomy and layered architecture, these drones can perform complex tasks that aren't possible with regular drones. They can revolutionize different technologies, including emergency responses, film-making, agriculture, and other important areas. 
+Autonomous Drone Navigation incorporates a combination of sensors, localization, and path planning algorithms to operate without human intervention. Through different levels of autonomy and layered architecture, these drones can perform complex tasks that aren't possible with regular drones. They can revolutionize different technologies, including emergency responses, film-making, agriculture, and other important areas. 
 
 
 # Resources
