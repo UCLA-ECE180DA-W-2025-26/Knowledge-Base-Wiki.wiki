@@ -6,17 +6,22 @@ Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You di
 
 Cryptocurrency was born out of a deep distrust of the traditional financial system, especially after the 2008 global financial crisis. It allows for a decentralized currency that eliminates the need for trusted third party sources such as banks and governments. 
 
-Bitcoin, for example, has no single authority <mark>. ** The network </mark>** is run by thousands of independent computers or nodes all around the world, where each computer has its own identical copy of the public ledger. This public and shared ledger is called the blockchain. Another perk of the shared massive network is its security. This massive, decentralized network is also highly secure; corrupting it would require simultaneously hacking a majority of its computers, an almost impossible feat. **<mark>This security was the primary reason for the rise of bitcoin. Many felt that there needed to be a decentralized currency that users could use for their common currency.  To understand what exactly makes this technology secure we need to dive into understanding the bitcoin blockchain. </mark>**
+Bitcoin, for example, has no single authority <mark>.The network </mark> is run by thousands of independent computers or nodes all around the world, where each computer has its own identical copy of the public ledger. This public and shared ledger is called the blockchain. Another perk of the shared massive network is its security. This massive, decentralized network is also highly secure; corrupting it would require simultaneously hacking a majority of its computers, an almost impossible feat. **<mark>This security was the primary reason for the rise of bitcoin. Many felt that there needed to be a decentralized currency that users could use for their common currency.  To understand what exactly makes this technology secure we need to dive into understanding the bitcoin blockchain. </mark>**
 
 ## Blockchain
 
 The blockchain is essentially a digital ledger or a database that is shared and synchronized across a network of computers. Each block makes up a sort of a page of a ledger book, describing values and transactions based on the digital currency. Each block is chained to the next meaning that the link structure is immutable. 
 
+
 <img width="288" height="175" alt="image" src="https://github.com/user-attachments/assets/3b2d601d-09d1-4e23-b0f4-3c1465a411b5" />
 
 source: https://crypto.com/en/university/what-is-blockchain-consensus
 
-The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. This creates a domino effect and as we see later on this will require a mining of all the following blocks. Blockchain is essentially just the technology that allows bitcoin to be built as it stores all the essential information for bitcoin. 
+The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. **<mark>Hence, this creates a domino effect that would require an attacker to re-calculate every subsequent block—a process known as 'mining'—making fraud computationally exhausting. 
+
+Ultimately, the blockchain is essentially just the technology that allows Bitcoin to be built, storing all the essential information in an immutable chain of hashes. However, for a transaction to be included in that chain, it must be proven legitimate. This is where Cryptography comes in. Just as a block has a hash to secure its place in the blockchain, every separate transaction is hashed and digitally signed to provide ownership. This is where our discussion on cryptography for Bitcoin will begin. </mark> **
+
+
 
 <img width="282" height="179" alt="image" src="https://github.com/user-attachments/assets/59defeae-7214-4d26-9f24-8ebdf30e9403" />
 
