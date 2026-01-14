@@ -1,6 +1,6 @@
 ## Introduction
 
-Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that.
+Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that ==by discussing the background and context of why bitcoin was created. ==
 
 ## Context of Cryptocurrency
 
@@ -72,3 +72,4 @@ https://www.pluralsight.com/resources/blog/guides/the-cryptography-of-bitcoin
 
 https://www.coinbase.com/learn/crypto-basics/what-is-proof-of-work-or-proof-of-stake
 
+](https://docs.google.com/document/d/1AmNhEixmXHkaX-Z7bKEGXzXAl6F_YISY5u2AWMnnWEc/edit?usp=sharing)
