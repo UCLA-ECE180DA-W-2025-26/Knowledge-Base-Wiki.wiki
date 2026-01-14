@@ -1,17 +1,30 @@
 Image Alignment is the process of taking different images and spatially transforming them into the same coordinate system. This allows for the accurate merging or comparison of images taken at different times, viewpoints, or even sensors. Although there are many different approaches to image alignment, this article focuses on feature based image stitching -- an approach that depends on the identification of matching distinctive points or "features" (ie edges, blobs, corners). 
 
-For this article, we will walk through the steps of the image alignment process. Note that each of these topics could be deeply explored, but we will center on the overview of the process. We will consider the two images below taken of the same place, yet at different camera perspectives. How can we stitch these pictures together to reveal the full scene? [6]
+For this article, we will walk through the steps of the image alignment process. Note that each of these topics could be deeply explored, but we will center on the overview of the process. Let's consider the two images below taken of the same place, yet at different camera perspectives. How can we stitch these pictures together to reveal the full scene? [6]
 
 <img width="864" height="315" alt="Screenshot 2025-11-05 at 4 33 09 PM" src="https://github.com/user-attachments/assets/5c7fe2b9-2cbf-4304-acfc-61695bcd55ca" />
 
+## Image Stitching Pipeline
+<img width="379" height="499" alt="image" src="https://github.com/user-attachments/assets/61c24177-e82b-4b88-93f0-f7e815b68a16" />
+
+Feature-based image stitching follows four main stages
+1. Find distinctive features using SIFT
+2. Match these features between both images
+3. Remove incorrect matches with RANSAC
+4. Align images using homography and warping
+
+All of these stages together seamlessly put two separate images into one panorama. 
+
 
 ## SIFT (Scale-Invariant Feature Transform)
-To begin we use SIFT, a 5 step algorithm used for the actual detection of the feature in an image. Hence the name, SIFT is both scale and rotation invariant, meaning whether the image is resize or rotated the features remain consistent. 
+SIFT is a 5 step algorithm used for detecting features in an image. Hence the name, SIFT is both scale and rotation invariant, meaning whether the image is resize or rotated the features remain consistent. 
 
 
 ### 1. Detection of Scale-space Extrema
 
-Key features in an image are seen during multiple blur levels. In order to mimic zooming, the image is repeatedly blurred at different Gaussian sigmas. This is referred to as the scale-space function or the convolution of Gaussian Blur and the image input. 
+Key features in an image are seen during multiple blur levels. In order to mimic zooming in and out, the image is repeatedly blurred at different levels. These blurred images and then subtracted from one another (Difference of Gaussian). Subtraction highlights the regions with the strongest intensity changes. This could include corner or edges, while excluding background information with minimal changes. 
+
+This process is mathematically represented as the scale-space function or the convolution of Gaussian Blur with the image input. 
 
 $L(x, y, \sigma) = G(x, y, \sigma) * I(x, y)$
 
@@ -19,23 +32,23 @@ Image Input Function: $I(x, y)$
 
 Gaussian Blur Function:  $G(x, y) = \frac{1}{2 \pi \sigma^2} e^{-\frac{x^2 + y^2}{2 \sigma^2}}$
 
+#### Difference of Gaussian [2]
+![sift_dog](https://github.com/user-attachments/assets/aeac4ca2-7799-497d-af60-f10f73a37e85)
+
 The resulting blurs look like the picture below. [2]
 
 <img src="https://github.com/user-attachments/assets/2436ff9a-73d4-431d-b565-5906839626c9" width="200" />
 
 
-Once we have the many levels of blurs, we subtract them from each other, also referred to as the difference of Gaussian (DoG). This subtraction finds the high-frequency main regions of intensity, and removes the background information. Essentially, it will highlight the local contrast for both space and scale. 
-
-#### Difference of Gaussian [2]
-![sift_dog](https://github.com/user-attachments/assets/aeac4ca2-7799-497d-af60-f10f73a37e85)
-
-After the DoG, we are left with scale space sheets. A pixel within the image is compared to the 8 neighbor pixels on that specific scale sheet, the 9 pixels in the above scale, and the 9 pixels in the below scale. Through these 26 checks, local extrema are declared as potential keypoints. 
+After the DoG, we are left with scale space sheets. To find the potential keypoints, we look for local extrema. In other words, we find the parts of the image that stand out by either being brighter or darker than the regions surrounding them. A pixel in the image is compared to the 8 neighbor pixels on its specific scale sheet, the 9 pixels in the above scale, and the 9 pixels in the below scale. Through these 26 checks, local extrema are declared as potential keypoints. 
 
 #### Finding Local Extrema [2]
 ![sift_local_extrema](https://github.com/user-attachments/assets/caaf50a0-1139-43ef-852b-33b1542320dc)
 
 ### 2. Localization of Key Points
-With a base of potential keypoints, we can refine further by implementing thresholds with the taylor series expansion of the scale space. The DoG produced too many keypoints, where many points lack contrast or lie on an edge. To remove such noise and retrieve more reliable keypoints, the Taylor series expansion provides a more accurate location of the extrema. 
+With a base of potential keypoints, we can refine further for the DoG provides too many keypoints. We want to remove more low contrast or edges which are not distinctive or reliable enough. We implement thresholds to remove such noise and gather the reliable keypoints. 
+
+This refinement uses the taylor series expansion of the scale space to find a more accurate location of the extrema. 
 
 $$
 \text{Taylor Series} = \sum_{k=0}^{\infty} \frac{1}{k!} f^{(k)}(c) (x - c)^k
@@ -49,9 +62,11 @@ This location's intensity is compared against a chosen threshold value (eg 0.03)
 
 ### 3. Assignment of Orientation
 
-Once the keypoint list is filtered, the keypoints must be given an orientation. An orientation is required to ensure rotation-invariant properties of SIFT. To understand the direction of intensity, we must calculate the gradients for each keypoint and compare to the small region surrounding it. The gradient reveals where the image changes (ie where it gets darker or bright). 
+Once the keypoint list is filtered, each keypoint must be given an orientation. An orientation is required to ensure rotation-invariant properties of SIFT (i.e. if an image is rotated we can still recognize the same features by using their local orientation rather than the image's global coordinates). 
 
-Gradient Equations:
+To find this orientation, we calculate the gradients for each keypoint, and compare to the small region surrounding it. The gradient reveals where the image changes to be brighter or darker. These local gradients are collected into an orientation histogram, usually covering the full range from 0 to 360 degrees. The highest peak in the histogram represents the dominant orientation for that specific keypoint.
+
+Gradient calculations:
 
 Partial Derivatives: $I_x = \frac{\partial I}{\partial x}, \quad I_y = \frac{\partial I}{\partial y}$
 
@@ -59,7 +74,7 @@ Magnitude: $m(x, y) = \sqrt{(I_x)^2 + (I_y)^2}$
 
 Direction: $\theta(x, y) = \tan^{-1}\left(\frac{I_y}{I_x}\right)$
 
-These local gradients are taken and put into an orientation histogram, usually covering the full range from 0 to 360 degrees. Each bin for the histogram will represent both a magnitude and direction of the gradient that contributes to that bin's weight. The highest peak represents that dominant orientation. Each keypoint is described relative to this peak and therefore is not affected by rotation.
+Each bin in the histogram represents both a magnitude and direction of the gradient that contributes to that bin's weight.  Each keypoint is described relative to this peak and therefore is not affected by rotation.
 
 Histogram Example [2]:
 
