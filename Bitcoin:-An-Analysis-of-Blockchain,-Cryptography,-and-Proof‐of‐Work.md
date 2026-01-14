@@ -1,6 +1,6 @@
 ## Introduction
 
-Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that <mark> by discussing the background and context of why bitcoin was created.</mark>
+Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that <span style="background-color: #FFFF00"> by discussing the background and context of why bitcoin was created.</span>
 
 ## Context of Cryptocurrency
 
