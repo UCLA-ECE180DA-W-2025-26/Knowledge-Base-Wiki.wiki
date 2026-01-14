@@ -5,7 +5,9 @@ An Inertial Measurement Unit (IMU) is an electronic device that measures angular
 
 
 ## 2. Physics & Math of IMU Navigation
-**Accelerometers:** Accelerometers measure a body’s linear acceleration and the effect of gravity. Position data can be obtained by taking the double integral of acceleration with respect to time. After double integration, even a small bias can lead to quadratic growth in error. For example, following the equations above, a steady bias of 0.01 m/s^2 equates to an error of 18m over just a minute and 64,800m over an hour. This compounding error, known as drift, will be examined further in Section 3.
+**Accelerometers:** Accelerometers measure a body’s linear acceleration and the effect of gravity. Position data can be obtained by taking the double integral of acceleration with respect to time. After double integration, even a small bias can lead to quadratic growth in error. For example, following the derivative equation below, a steady bias of 0.01 m/s^2 equates to an error of 18m over just a minute and 64,800m over an hour. This compounding error, known as drift, will be examined further in Section 3.
+
+![unnamed](https://github.com/user-attachments/assets/b0b35470-1770-414e-85d1-2908fc10c3dc)
 
 **Gyroscopes:** Gyroscopes measure angular velocity (ω) to determine a body’s rate of change of orientation. A body’s orientation can be determined by integrating over angular velocity with respect to time. The angular velocity vector is converted to a skew-symmetric matrix to describe how this rotation acts on all three coordinate axes simultaneously.
 
