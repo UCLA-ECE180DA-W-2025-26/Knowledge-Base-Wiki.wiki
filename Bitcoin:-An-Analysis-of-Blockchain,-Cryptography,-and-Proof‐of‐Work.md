@@ -19,7 +19,7 @@ source: https://crypto.com/en/university/what-is-blockchain-consensus
 
 The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. **<mark>Hence, this creates a domino effect that would require an attacker to re-calculate every subsequent block—a process known as 'mining'—making fraud computationally exhausting. </mark>**
 
-**<mark> Ultimately, the blockchain is essentially just the technology that allows Bitcoin to be built, storing all the essential information in an immutable chain of hashes. However, for a transaction to be included in that chain, it must be proven legitimate. This is where Cryptography comes in. Just as a block has a hash to secure its place in the blockchain, every separate transaction is hashed and digitally signed to provide ownership. This is where our discussion on cryptography for Bitcoin will begin. </mark>**
+<mark> Ultimately, the blockchain is essentially just the technology that allows Bitcoin to be built, storing all the essential information in an immutable chain of hashes. However, for a transaction to be included in that chain, it must be proven legitimate. This is where Cryptography comes in. Just as a block has a hash to secure its place in the blockchain, every separate transaction is hashed and digitally signed to provide ownership. This is where our discussion on cryptography for Bitcoin will begin. </mark>
 
 
 
