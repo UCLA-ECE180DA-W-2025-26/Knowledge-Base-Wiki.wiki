@@ -1,12 +1,12 @@
 ## Introduction
 
-Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that <mark> by discussing the background and context of why bitcoin was created.</mark>
+Imagine a businessman in a tuxedo offering you a Bitcoin for $10 in 2010. You didn’t take it. You’d feel like a fool now, but you didn’t refuse because you weren't smart—you just didn't know what it was. Let's fix that **<mark> by discussing the background and context of why bitcoin was created.</mark>**
 
 ## Context of Cryptocurrency
 
 Cryptocurrency was born out of a deep distrust of the traditional financial system, especially after the 2008 global financial crisis. It allows for a decentralized currency that eliminates the need for trusted third party sources such as banks and governments. 
 
-Bitcoin, for example, has no single authority<mark>. The network </mark> is run by thousands of independent computers or nodes all around the world, where each computer has its own identical copy of the public ledger. This public and shared ledger is called the blockchain. Another perk of the shared massive network is its security. This massive, decentralized network is also highly secure; corrupting it would require simultaneously hacking a majority of its computers, an almost impossible feat. <mark>This security was the primary reason for the rise of bitcoin. Many felt that there needed to be a decentralized currency that users could use for their common currency.  To understand what exactly makes this technology secure we need to dive into understanding the bitcoin blockchain. </mark>
+Bitcoin, for example, has no single authority**<mark>. The network </mark>** is run by thousands of independent computers or nodes all around the world, where each computer has its own identical copy of the public ledger. This public and shared ledger is called the blockchain. Another perk of the shared massive network is its security. This massive, decentralized network is also highly secure; corrupting it would require simultaneously hacking a majority of its computers, an almost impossible feat. **<mark>This security was the primary reason for the rise of bitcoin. Many felt that there needed to be a decentralized currency that users could use for their common currency.  To understand what exactly makes this technology secure we need to dive into understanding the bitcoin blockchain. </mark>**
 
 ## Blockchain
 
