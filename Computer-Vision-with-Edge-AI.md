@@ -11,6 +11,10 @@ For years, this kind of heavy-duty AI processing was performed in the cloud, whe
 <img width="409" height="253" alt="image" src="https://github.com/user-attachments/assets/7d265224-2e1b-4304-a11f-4e1dd3b13d4f" />
 
 
+## The Unique Burden of Visual Data
+It's important to distinguish why Edge CV is significantly more difficult than other forms of Edge AI, such as Natural Language Processing (NLP) or sensor analytics. The primary differentiator is the dimensionality and volume of the data. A temperature sensor may send 4 bytes of data once per second, while a text message is a few kilobytes. In contrast, an uncompressed 1080p video stream at 60 frames per second generates roughly 3 gigabits of data per second. Unlike audio or text, images are 2D matrices of pixels. In the video, 90% of the pixels (the sky, the static road) may be background noise that AI must process to find the 10% that matters (the pedestrian). This massive data throughput is unique to CV, as, unlike for text applications, every word carries semantic meaning. 
+
+
 ---
 
 ## The Case for Edge Computing
@@ -31,6 +35,10 @@ The primary challenge in Edge CV is a fundamental trade-off between model accura
 
 * **Cloud-based models** (like Faster R-CNN) are large and computationally “heavy.” They can achieve state-of-the-art accuracy but require powerful, energy–hungry GPUs to run.
 * **Edge devices** (like a smartphone or Raspberry Pi) may be more affordable, but have limited computing power and a strict “power budget,” making them unsuitable for running massive models.
+
+ To understand the scale of this challenge, one must look at the computational cost required by standard neural networks:
+
+A single forward pass (inference) of a standard VGG16 image classification model requires roughly 30.9 billion floating-point operations, while a standard ResNet-50 requires about 4 billion FLOPs. To run object detection on a video stream at a smooth 30 frames per second, an edge device must be capable of sustaining over 100 billion operations per second (100 GFLOPS) continuously, without overheating. A model with 100 million parameters (weights) takes up roughly 400 MB of memory. Every time the model makes a prediction, the processor must fetch these weights from memory. Low-power edge devices often lack the memory bandwidth to move this data fast enough, creating a bottleneck known as the "memory wall."
 
 Thus, the entire field of Edge CV revolves around the question: How do you run a “good enough” model on a “small enough” device in real-time?
 
@@ -100,7 +108,7 @@ An example system (e.g., NVIDIA DRIVE PX2) runs a TensorRT lightweight model, pr
 
 This intelligent architecture combines the advantages of edge and cloud computing. This is suitable for applications that can tolerate some delay but may still need to be robust and efficient.
 
-An example city wants to detect traffic congestion using a smart traffic monitoring system. An edge-only system might use a low-resolution grayscale model to run fast, but may be less accurate, especially in adverse weather conditions. A cloud-only system could use a high-resolution color model that is more accurate, but is completely dependent on a good internet connection. If the network is bad, the cloud receives “jumping frames” and its accuracy plummets.
+An example city wants to detect traffic congestion using a smart traffic monitoring system. An edge-only system might use a low-resolution grayscale model to run fast, but may be less accurate, especially in adverse weather conditions. A cloud-only system could use a high-resolution color model that is more accurate, but it is completely dependent on a good internet connection. If the network is bad, the cloud receives “jumping frames” and its accuracy plummets.
 
 A hybrid solution would incorporate a “decision maker” on the edge device that constantly monitors the network quality.
 * **If the network is good** (e.g., > 3000 KB/s), the device will stream the high-quality video to the cloud to allow the server to run the high-accuracy mode.
@@ -110,7 +118,7 @@ A hybrid solution would incorporate a “decision maker” on the edge device th
 
 ---
 
-Edge computer vision represents a major shift in how AI is developed. Moving computation from the centralized cloud to local devices, solves the critical challenges of latency, bandwidth, privacy, and reliability. However, this move is not “free,” forcing engineers to battle the trade-off between accuracy and efficiency. Through a combination of specialized hardware, lightweight AI models, and powerful optimization engines, continuous advances in both areas are possible. Whether through an “all-on-the-edge” system for autonomous cars or a “hybrid two-tier” model for smart cities, Edge CV is the key enabling technology for a future of truly intelligent, real-time, and autonomous systems.
+Edge computer vision represents a major shift in how AI is developed. Moving computation from the centralized cloud to local devices solves the critical challenges of latency, bandwidth, privacy, and reliability. However, this move is not “free,” forcing engineers to battle the trade-off between accuracy and efficiency. Through a combination of specialized hardware, lightweight AI models, and powerful optimization engines, continuous advances in both areas are possible. Whether through an “all-on-the-edge” system for autonomous cars or a “hybrid two-tier” model for smart cities, Edge CV is the key enabling technology for a future of truly intelligent, real-time, and autonomous systems.
 
 
 ## Sources
