@@ -17,9 +17,9 @@ The blockchain is essentially a digital ledger or a database that is shared and 
 
 source: https://crypto.com/en/university/what-is-blockchain-consensus
 
-The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. **<mark>Hence, this creates a domino effect that would require an attacker to re-calculate every subsequent block—a process known as 'mining'—making fraud computationally exhausting. 
+The only way to change the block on a block chain is to basically change all the blocks after it. This is because every block has a digital seal called a hash, and if anything is changed the hash is changed, and each block uses the hash of the previous seal. **<mark>Hence, this creates a domino effect that would require an attacker to re-calculate every subsequent block—a process known as 'mining'—making fraud computationally exhausting. </mark>**
 
-Ultimately, the blockchain is essentially just the technology that allows Bitcoin to be built, storing all the essential information in an immutable chain of hashes. However, for a transaction to be included in that chain, it must be proven legitimate. This is where Cryptography comes in. Just as a block has a hash to secure its place in the blockchain, every separate transaction is hashed and digitally signed to provide ownership. This is where our discussion on cryptography for Bitcoin will begin. </mark> **
+**<mark> Ultimately, the blockchain is essentially just the technology that allows Bitcoin to be built, storing all the essential information in an immutable chain of hashes. However, for a transaction to be included in that chain, it must be proven legitimate. This is where Cryptography comes in. Just as a block has a hash to secure its place in the blockchain, every separate transaction is hashed and digitally signed to provide ownership. This is where our discussion on cryptography for Bitcoin will begin. </mark>**
 
 
 
@@ -29,7 +29,10 @@ source: https://www.athena-alpha.com/mempool/
 
 ## Cryptography 
 
-We have two main pieces: the private key and the public key pair. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
+
+To ensure that the rightful owner can move funds on the ledger, Bitcoin uses a pair of keys: the private key and the public key. The private key is completely private no one should ever be able to have access to it. Our private key allows us to take the hash of our transaction, apply the private key, and when others want to verify it, they use our public key to check that our signature is authentic and mathematically corresponds to the transaction hash. This proves the signature could only have been created by our matching private key. These values are unique and only matched based on the private key and public key pair.
+
+ 	**<mark> While cryptography ensures that only the rightful owner can authorize a transaction it doesn’t solve the problem of timing and order. The other main piece of the puzzle for security. In a decentralized system with no central bank to keep track of the clock, the network needs a way to agree on which transactions happened first to prevent users from making multiple valid transactions with the same currency, or also make fake transactions in general. This is where the Proof-of-Work system comes in where the emphasis of security is now created by a massive, collective effort to secure the entire ledger. </mark>**
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9fdf249a-d41a-4d63-b926-48923096fef0" />
 
@@ -46,22 +49,23 @@ source:https://www.bankrate.com/investing/what-is-bitcoin-mining/
 
 The puzzle to be solved isn’t really a puzzle, it is more of a pure guessing game. The miner runs all the data from the block header through SHA-256 a cryptographic function to produce a hash, and the puzzle is to find a hash that is less than the difficulty target. Where the miner tries millions of nonces per second or more until it finds a hash less than the target value, where there is no predictable or observable pattern at all between the nonce and the hash output.
 
+
+**<mark>While these cryptographic puzzles and mining systems happen behind the scenes to secure the network, most people don't interact with the blockchain's raw code. Instead, they use user-friendly platforms to buy and sell. To see how these complex theories of decentralization and security play out in the real world, let's take a Deep Dive on a Single Bitcoin Exchange. </mark>**
+
+
 <img width="313" height="161" alt="image" src="https://github.com/user-attachments/assets/76ed6dbc-d7bb-42f8-a628-6659bdb3740f" />
 
 source: https://cheapsslsecurity.com/p/what-is-the-sha-2-sha256-hashing-algorithm/
 
 ## Deep Dive on a Single Bitcoin Exchange
 
-A deep dive into what exactly happens when a bitcoin transaction happens. Let’s say we have two characters Brock Chainey and Professor Shoarinejad. Let’s say Brock wants to send a singular bitcoin to Professor. Brock's wallet and uses his private key to create a digital signature, proving ownership and authorizing the transaction. This is broadcast to the network, where nodes validate the signature using Brock's public key and confirm he has sufficient funds.
+**<mark>Now that we have covered a lot of the fundamental ideas of Bitcoin, let's take a deep dive into what exactly happens when a bitcoin transaction happens to get a better understanding. </mark>** We have two characters Brock Chainey and Professor Shoarinejad and let’s say Brock wants to send a singular bitcoin to Professor. **<mark> Brock opens his wallet</mark>** and uses his private key to create a digital signature, proving ownership and authorizing the transaction. This is broadcast to the network, where nodes validate the signature using Brock's public key and confirm he has sufficient funds.
+
 Valid transactions are added to the memory pool or the “mempool”, the waiting room of all the valid, unconfirmed transactions. From here Bitcoin miners see the transactions in the mempool, and builds up the candidate block where they must win a Proof-Of-Work puzzle allowing them to add it to the blockchain, where the miner that successfully adds it to the blockchain and links it to the prior block receives compensation (in the form of newly created bitcoin, known as the 'block reward,' and all the transaction fees from the block).
 
-When Brock's transaction is included in a block, it has one confirmation. Each subsequent block adds another confirmation. After six confirmations (which takes roughly 60 minutes), the transaction is considered computationally irreversible. The public ledger is now updated, and Professor officially has the Bitcoin.
+When Brock's transaction is included in a block, it has one confirmation. Each subsequent block adds another confirmation. After six confirmations (which takes roughly 60 minutes), the transaction is considered computationally irreversible. The public ledger is now updated, and Professor officially has the Bitcoin. **<mark> This idea of the six confirmations is a practical application that makes up Bitcoin’s idea of ‘The Longest Chain Rule’: the core of bitcoin’s security where the network always trusts the version of history that has the most computation work behind it. </mark>**
 
-## Security of Bitcoin 
-
-At the core of bitcoin’s security is the longest chain. Let’s now say that Brock is a bad actor and wants to trick the Professor into thinking he received his bitcoin on the network.
-
-To make this happen Brock will broadcast a real transaction of sending the bitcoin to the professor and the honest network will continue to mine including the valid transformation, and once the blockchain reaches 6 confirmations we know that it is valid. However, at the same time let’s say Brock creates a parallel blockchain without the transaction. 
+ Let’s now say that Brock is a bad actor and wants to trick the Professor into thinking he received his bitcoin on the network. To make this happen Brock will broadcast a real transaction of sending the bitcoin to the professor and the honest network will continue to mine including the valid transformation, and once the blockchain reaches 6 confirmations we know that it is valid. However, at the same time let’s say Brock creates a parallel blockchain without the transaction. 
 
 To succeed, Brock needs over 51% of the network's entire computing power. This would allow his secret chain to eventually grow longer than the honest chain. He could then broadcast his longer chain, and the network would be forced to accept it as the new truth, erasing the original transaction.
 
