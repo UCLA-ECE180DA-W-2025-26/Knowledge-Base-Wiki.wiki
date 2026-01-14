@@ -1,19 +1,31 @@
+# From ALOHA to 5G — and the Road to 6G
+
+**Key takeaways**
+
+- Wireless networks evolved from **contention** (send-and-retry) to **coordination** (scheduled, orthogonal resources).
+- ALOHA never disappeared: it lives on in modern **random access** (e.g., 5G PRACH) and **grant-free** uplink patterns.
+- 5G’s big leap is **spatial engineering** (massive MIMO + beams) plus a **programmable core** (slicing + edge).
+- 6G likely pushes further: **sub-THz**, **cell-free/distributed MIMO**, **programmable environments (RIS)**, and **AI-native control**.
+
 ## Introduction
 
 This article traces the evolution of wireless networking from the groundbreaking ALOHA system of the 1970s through the 5G era and into the emerging landscape of 6G. At its core, this journey reflects a fundamental shift from simple, decentralized contention-based access to highly coordinated, structured systems powered by orthogonal resources, massive MIMO, and intelligent beamforming. We explore how ALOHA's elegant simplicity—"send now, retry later"—remains relevant today as the initial handshake in modern cellular networks, while examining the radical transformations coming with 6G: sub-terahertz spectrum, cell-free architectures, reconfigurable intelligent surfaces, and AI-native control. Understanding this trajectory helps us see not just how networks became faster, but *why* they evolved the way they did and where they're headed next.
 
 ## Why ALOHA mattered
+
 In the early 1970s, the University of Hawaiʻi’s ALOHA network let many users share one channel by transmitting whenever they had data and retrying after a random delay if a collision occurred. That mindset—contention over coordination—was wonderfully simple. It inspired Ethernet and Wi-Fi families and, even today, remains the fastest way for a device to say “hey, I’m here” without asking permission first.
+
 The catch: when many users try at once, collisions rise quickly. That’s fine for light, sporadic traffic, but not for a city of phones streaming video. The cellular path solved this by keeping ALOHA for the first hello and relying on planned, scheduled access for everything after.
+
 ## The cellular arc
 
-1G → 3G moved from analog voice to digital voice/data and introduced code/time sharing, power control, and basic packet concepts.
+Across generations, the theme is clear: **less randomness, more orthogonality and spatial engineering**.
 
-4G (LTE) made the network fully IP, adopted OFDM on the air, added link adaptation and MIMO, and treated bandwidth like a flexible grid that could be scheduled per user.
-
-5G (NR) generalized the OFDM grid (multiple subcarrier spacings), scaled MIMO into massive MIMO with beamforming, added mmWave for huge channels, and turned the core into a software platform with slicing and edge compute.
-
-Across these generations the theme is clear: less randomness, more orthogonality and spatial engineering.
+| Generation | Core shift | Access / scheduling idea (headline) |
+|---|---|---|
+| 1G–3G | Analog → digital voice/data; early packetization | Increasing coordination via time/code sharing + power control |
+| 4G (LTE) | All‑IP mobile broadband | OFDM resource grid scheduled per user; MIMO becomes mainstream |
+| 5G (NR) | Programmable platform (RAN + core + edge) | Flexible OFDM numerology; massive MIMO/beamforming; mixed scheduled + grant‑free uplink |
 
 <img width="789" height="423" alt="1g-5g" src="https://github.com/user-attachments/assets/2c26e2cb-ae59-4014-a448-e962fb261454" />
 
@@ -23,6 +35,23 @@ Even the most coordinated system needs a first handshake:
 
 - **PRACH (Random Access Channel):** A phone picks a preamble and transmits it without a grant. The base station replies with timing and a temporary ID, then resolves any contention if two devices picked the same preamble.
 - **Grant-free / configured-grant uplink:** For tiny, sporadic IoT payloads, 5G can skip per-packet scheduling, letting devices send immediately on configured resources. This trims latency and energy, trading a little collision risk for simplicity—very much in ALOHA's spirit.
+
+```mermaid
+sequenceDiagram
+    participant UE as UE
+    participant gNB as gNB
+
+    UE->>gNB: Msg1 — PRACH preamble
+    gNB-->>UE: Msg2 — Random Access Response (RAR)
+    UE->>gNB: Msg3 — RRC request (scheduled)
+    gNB-->>UE: Msg4 — Contention resolution
+```
+
+| Mechanism | Where it shows up | What triggers it | Collision handling | Best for |
+|---|---|---|---|---|
+| Pure ALOHA | Classic ALOHAnet (and “send now, retry later” ideas) | Transmit anytime | Retransmit after random delay | Very light, sporadic traffic |
+| 5G PRACH random access | Initial attach, handover, (re)entry | UE sends preamble without grant | Contention resolution procedure | Fast “hello” / network entry |
+| Configured grant (grant‑free) | Small uplink bursts | Preconfigured resources | Possible collisions (managed by design) | Low-latency IoT / sporadic uplink |
 
 Once a device is in, the network flips to scheduled OFDM + (massive) MIMO for predictable latency, high spectral efficiency, and reliability.
 
@@ -58,46 +87,24 @@ Standards aren't set yet, but the research community and industry roadmaps are c
 
 8. **Stronger privacy and security by design** — Post-quantum cryptography, hardware roots of trust, and jamming-resilient designs move from optional to mandatory, especially as networks control infrastructure and vehicles.
 
-## What stays the same vs. what changes
-What stays the same vs. what changes
-Stays the same
-Random access remains the fastest way to say “hello.”
+## What stays the same vs. what changes (5G → 6G)
+
+| Theme | Stays the same (principle) | Changes with 6G (direction) | Practical implication |
+|---|---|---|---|
+| Initial access | Random access remains the fastest way to say “hello.” | More devices + NTN links + tighter latency goals push smarter access control | Better contention management and prediction-driven access |
+| Efficiency | Scheduled, orthogonal resources stay the backbone for sustained data | More “resources” become controllable: distributed antennas and programmable environments (RIS) | Scheduling extends beyond time/frequency into space and environment |
+| Spatial reuse | Beams and feedback loops continue to drive spectral efficiency | Ultra‑narrow beams + cell‑free cooperation tighten synchronization needs | More calibration/sync complexity, but more uniform performance |
+| System design | Reliability/security/energy always matter | Energy + security become first‑class constraints from day one | End-to-end design: radios, transport, compute, and trust chain |
+
+## What this means for builders
+
+- **Tiny devices:** Contention-based or configured-grant uplinks keep getting easier and cheaper.
+- **Interactive systems (AR/VR, teleoperation, robotics):** Plan to use 6G’s edge + sensing capabilities, not just raw bandwidth.
+- **Cities and campuses:** Expect mixes of distributed antennas, RIS panels, and edge servers—more software-defined radio spaces than traditional cell sites.
+- **Global services:** NTN makes “works anywhere” a realistic target.
 
 
-Scheduled, orthogonal resources remain the backbone for sustained data.
-
-
-Beams and feedback loops continue to drive spectral efficiency.
-
-
-Changes with 6G
-Space matters even more: ultra-narrow beams, cooperative antennas, and programmable surfaces.
-
-
-Compute and sensing become first-class citizens of the air interface, not just apps riding on top.
-
-
-Coverage extends upward (NTN) and indoors via engineered environments.
-
-
-Energy and security are design constraints from day one, not afterthoughts.
-
-
-What this means for builders
-For tiny devices, contention-based or configured-grant uplinks will keep getting easier and cheaper.  Interactive systems (AR/VR, teleoperation, robotics), plan to use 6G’s edge + sensing capabilities, not just raw bandwidth.  Cities and campuses, expect infrastructure that mixes distributed antennas, RIS panels, and edge servers—more software-defined radio spaces than traditional cell sites.  Global services, NTN makes “works anywhere” a realistic target.
-
-
-
-
-
-
-
-
-
-
-# 
-
-# Sources
+## Sources
 
 
 N. Abramson, “THE ALOHA SYSTEM—Another alternative for computer communications,” AFIPS FJCC, 1970. https://www.eng.hawaii.edu/wp-content/uploads/2020/06/abramson19xx-THE-ALOHA-SYSTEM%E2%80%94Another-alternative-for-computer-communications.pdf
@@ -107,7 +114,7 @@ Univ. of Hawaiʻi College of Engineering, “ALOHAnet.” https://www.eng.hawaii
 IEEE Milestones (ETHW), “Ethernet LAN (1973–1985) — inspired by ALOHAnet.” 
 https://ieeemilestones.ethw.org/Milestone-Proposal%3AEthernet_Local_Area_Network_%28LAN%29%2C_1973-1985
 
-3GPP/ETSI TS 38.300, “NR; Overall description; Stage-2,” Release 18. https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/15.03.00_60/ts_138211v150300p.pdf
+3GPP TS 38.300, “NR; Overall description; Stage-2,” Release 18. https://www.3gpp.org/ftp/Specs/archive/38_series/38.300/
 
 
 3GPP/ETSI TS 38.211, “NR; Physical channels and modulation,” (PRACH details). 
@@ -147,4 +154,4 @@ NIST FIPS 203 & 204, “ML-KEM (Kyber) & ML-DSA (Dilithium) Post-Quantum Standar
 
 https://tridenstechnology.com/generations-of-mobile-networks/
 
-https://www.fierce-network.com/sponsored/6g-will-make-ubiquitous-cellular-connectivity-reality![alt](url)
+https://www.fierce-network.com/sponsored/6g-will-make-ubiquitous-cellular-connectivity-reality
