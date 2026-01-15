@@ -30,6 +30,11 @@ Satellite-Based Augmentation Systems (SBAS) use geostationary satellites with kn
 
 Lastly, Real-Time Kinematic (RTK) positioning uses measurements of the signal’s carrier wave phase in addition to the signal’s information content, relying on a single reference station to provide real-time corrections and achieving centimeter-level accuracy [10]. For RTK with a single base station, accuracy of 8mm plus 1ppm horizontal and 15mm plus 1ppm vertical relative to the vase station can be achieved [10]. RTK Technology was first introduced for surveying applications in the mid-1990s and uses phase measurements and a double difference approach to compensate for satellite, receiver, and atmospheric errors [7]. Modern RTK implementations can achieve initialization in seconds rather than minutes, making this technology practical for dynamic applications such as autonomous vehicle navigation. 
 
+<img width="1276" height="810" alt="image" src="https://github.com/user-attachments/assets/6bc9d949-668e-4b8e-a78e-f7ec0e237048" />
+<p align="center">
+Table 1. Comparison of GPS Positioning Techniques [7], [8], [9], [10]
+</p>
+
 ## Modern Applications and Challenges
 Location-based systems powered by GPS enable diverse applications across industries. GNSS plays a significant role in high precision navigation, positioning, and timing, providing a highly precise, continuous, all-weather, and real-time technique. RTK continues to be used in autopilot systems, precision farming to enable different rate application of fertilizers, machine control systems for construction equipment, and land surveying where base stations are located [10]. 
 
