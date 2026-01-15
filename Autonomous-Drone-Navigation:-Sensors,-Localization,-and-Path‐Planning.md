@@ -56,10 +56,6 @@ There are different types of SLAM technologies that are used depending on the en
 ![alt](https://www.thedroneu.com/wp-content/uploads/2024/03/What-is-LiDAR-Surveying.png)
 This uses light detection and ranging sensors to scan the environment by sending out laser pulses using the LiDAR sensor and how long they take to return. This works even in low-light and poor visibility situations, and is highly accurate and precise, even in complex environments. 
 
-### RGB-D SLAM 
-![alt](https://www.thedroneu.com/wp-content/uploads/2025/04/slam2.png)
-This uses a sophisticated RGB-D camera, which captures color images and depth information. This results in a high depth perception, improving navigation and accuracy. This creates a very high resolution 3D model, due to combining visual and depth data. 
-
 ### Visual SLAM
 ![alt](https://www.abiresearch.com/hubfs/Imported_Blog_Media/image-20240719073925-2-1-1.jpeg)
 This uses cameras to perform localization and mapping, identifying environmental factors like edges and vertices and making references in the environment. It relies on visual information, and therefore it's good for well-lit settings. 
