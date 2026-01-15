@@ -43,6 +43,12 @@ Location-based systems powered by GPS enable diverse applications across industr
 
 However, despite its capabilities, GPS still faces several challenges. These errors are sourced from clock errors, orbital drift, atmospheric and multipath delays, and radio frequency interference, which constantly threaten positioning accuracy [11]. Multipath is one of the main reasons for error in GNSS observations, occurring when signals reflect off buildings in urban environments [12]. Signal attenuation affects indoor positions, requiring alternative technologies like Wi-Fi positioning or Bluetooth beacons. Subscriptions to GNSS correction services and fusion of additional sensors like inertial navigation systems help mitigate these errors [11]. Additionally, security concerns have emerged regarding GPS spoofing and jamming, especially for critical infrastructure, defense applications, and autonomous systems.
 
+<p align="center">
+<img width="504" height="353" alt="image" src="https://github.com/user-attachments/assets/82687ead-101d-4026-b268-b2c9d8761981" />
+
+<p align="center">
+Fig 2: Multipath interference in GNSS positioning. The receiver processes both the direct signal from the satellite and a reflected signal bouncing off a surface, causing the path difference (Δs) to introduce positioning errors [12].
+
 ## Future Developments
 Modernization of the satellite system has been an ongoing initiative through a series of satellite acquisitions to meet growing needs of military, civilian, and commercial markets. GPS Block III satellites provide enhanced signal reliability, accuracy, and integrity, building upon features included in previous satellite generations [13]. These satellites deliver significant improvements including M-code signals with higher power to combat jamming, providing more than seven times the power of the P(Y) signal used for military operations today [13]. All GPS III signals are broadcast with greater accuracy due to enhanced atomic clocks specified to be three times more accurate than previous iterations. Up to 22 GPS III Follow-on satellites are projected to start launching in 2027, introducing improvements such as a fully digital navigation payload and retroreflector arrays for improved accuracy [24].
 
