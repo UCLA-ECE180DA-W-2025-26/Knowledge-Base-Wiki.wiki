@@ -8,8 +8,9 @@ Department of Electrical Engineering, UCLA
 
 Self driving cars are changing the world. Companies such as Tesla build self-driving car features. In big cities, you see Waymo cars driving around the city without any driver. In a [Tesla](https://www.tesla.com/fsd) electric car, you can put the car in FSD(full self-driving) mode. Tesla electric cars equipped with Full Self-Driving (FSD) mode can navigate roads, follow traffic laws, and execute complex maneuvers such as parking without any direct driver interference. It can even check your blind spots as opposed to drivers having to look at the side mirror and looking at the side mirror manually to make a lane change. 
 
-This Tesla self driving car right here is driving without a driver. They can go wherever they need to go. 
 ![alt](https://cdn.motor1.com/images/mgl/L3x89N/s1/tesla-actually-smart-summon-ass.webp)
+This Tesla self driving car right here is driving without a driver. They can go wherever they need to go. 
+
 
 
 
