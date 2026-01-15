@@ -60,6 +60,10 @@ This uses light detection and ranging sensors to scan the environment by sending
 ![alt](https://www.thedroneu.com/wp-content/uploads/2025/04/slam2.png)
 This uses a sophisticated RGB-D camera, which captures color images and depth information. This results in a high depth perception, improving navigation and accuracy. This creates a very high resolution 3D model, due to combining visual and depth data. 
 
+### Visual SLAM
+![alt](https://www.abiresearch.com/hubfs/Imported_Blog_Media/image-20240719073925-2-1-1.jpeg)
+This uses cameras to perform localization and mapping, identifying environmental factors like edges and vertices and making references in the environment. It relies on visual information, and therefore it's good for well-lit settings. 
+
 # Path Planning Algorithms
 In order to ensure a safe and efficient flight to the drone's destination, path planning algorithms are used. These algorithms enable the drone to perceive its surrounding environment and compute an original path using onboard computational mapping systems and sensors. 
 
