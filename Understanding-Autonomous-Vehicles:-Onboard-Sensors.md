@@ -41,3 +41,5 @@ All in all, sensors are vital to the future of autonomous vehicles and as they b
 [https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving](https://www.septentrio.com/en/learn-more/insights/role-gnss-localization-safe-assisted-driving)
 
 [https://chaklader.medium.com/sensor-fusion-techniques-in-autonomous-vehicle-navigation-delving-into-various-methodologies-and-c95acc67e3af](https://chaklader.medium.com/sensor-fusion-techniques-in-autonomous-vehicle-navigation-delving-into-various-methodologies-and-c95acc67e3af)
+
+[https://blog.rgbsi.com/sensor-fusion-autonomous-driving-systems-part-1](https://blog.rgbsi.com/sensor-fusion-autonomous-driving-systems-part-1)
