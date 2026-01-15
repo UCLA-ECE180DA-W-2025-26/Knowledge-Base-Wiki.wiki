@@ -1,11 +1,6 @@
 # Introduction
 Autonomous vehicles have gained significant prominence in recent years in the form of Tesla and Waymo as popular consumer-grade vehicles. They have increased convenience and safety for the user as they take control away from the user and use AI to make the best choice in any given situation. Using a combination of different sensors to be able to properly assess the environment the vehicle is in and machine learning models to identify and make correct choices in paths to take, autonomous vehicles may take over in the future.
-# Importance of Sensors
-Before learning how autonomous vehicles use sensors, the level of autonomy is important to understand when it comes to these vehicles.
 
-For autonomous vehicles, level 0 means no automation, level 1 means a single automated system such as steering or cruise control, and level 2 means the vehicle can control both steering and accelerating but a human sits in the driver seat and can take control of the vehicle at any time. Tesla Autopilot currently sits at Level 2 autonomy. Level 3 autonomy is a subtle change that allows vehicles to make some of their own decisions such as overtaking, and Level 4 autonomy means that they can be driven in designated zones without restrictions. Finally, Level 5 means that they can be driven in any environment without designated zones.
-
-It’s important to understand how closely sensors are tied to these levels. During level 3, the only way an autonomous vehicle is able to understand when to take over is if it has sensors of the vehicles around. As the levels increase, they only become more important as Level 5 autonomy means autonomous vehicles can work in any environment, including heavy snow and rain. To achieve these levels, sensors need to be reliable enough so that the vehicles can make informed decisions on choices to make.
 # Sensors
 Now, sensors are an important component for autonomous vehicles. For autonomous vehicles to gather data to perceive their surroundings, they use different onboard sensors, including LiDAR, RADAR, cameras, which are supplemented by ultrasonic sensors, IMUs, and GNSS, in tandem to get a complete picture.
 ## LiDAR
@@ -27,7 +22,11 @@ All these sensors work in tandem to provide data for autonomous vehicles to work
 
 The weaknesses of camera sensors, such as weak depth perception, is made up by LiDAR sensors, providing precise and unobscured depth perception. Vice versa, LiDAR's weakness of having no form of visibility is made up by the camera’s detailed visual information. Similarly, RADAR and LiDAR work together with RADAR giving longer range detection of objects and information on their movement while LiDAR provides a precise image of the area and actually can confirm the data RADAR reads. There’s also ultrasonic sensors, which may be slower and less precise than LiDAR sensors, but still have their uses in being better at sensing reflective services and overall being much more cost-effective than LiDAR. They often serve as parking sensors.
 
-All in all, sensors are vital to the future of autonomous vehicles and as they become more mainstream in the future, it’s important to understand how exactly these sensors work.
+# Sensor Fusion and Systems
+
+Sensors are vital to the future of autonomous vehicles and as they become more mainstream in the future, it’s important to understand how exactly these systems that use these sensors work. Sensor fusion is essentially the process of combining sensor data so that the combined data can have the least amount of uncertainty in its results. For example, we’ve already talked about how the sensors work in tandem to make up for each other's weaknesses. Sensor fusion is the culmination of that as it combines the strengths of each sensor together to create the most accurate view of the world around. It is the basis for any system an autonomous vehicle uses to perceive its surroundings.
+
+To perceive the world around them, autonomous vehicles first use sensors to obtain information on the environment. Then, they segment that information into similar data points such as road lanes, pedestrians, and sidewalks. Afterwards, they classify each of those segmented categories into relevant and irrelevant data. For example, a man sitting on his chair 100 meters behind the direction of travel for a self-driving vehicle would be considered irrelevant data while an open space in the road to avoid an accident would be relevant. Finally, sensors will continue to constantly monitor the relevant objects and send all this information so that the AI can make the best decisions possible. All in all, the quality of the sensors of an autonomous vehicle directly correspond to the quality of the data received and the ability for the AI to make the best decisions possible.
 
 # References
 [https://www.yellowscan.com/knowledge/how-does-lidar-work/](https://www.yellowscan.com/knowledge/how-does-lidar-work/)
