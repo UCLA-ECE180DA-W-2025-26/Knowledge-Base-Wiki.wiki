@@ -90,4 +90,5 @@ Autonomous Drone Navigation incorporates a combination of sensors, localization,
 5. [https://www.meegle.com/en_us/topics/autonomous-drones/autonomous-drone-perception-systems](https://www.meegle.com/en_us/topics/autonomous-drones/autonomous-drone-perception-systems)
 6. [https://www.thedroneu.com/blog/slam-technology/](https://www.thedroneu.com/blog/slam-technology/)
 7. [https://www.mdpi.com/2504-446X/7/3/169](https://www.mdpi.com/2504-446X/7/3/169)
-8. [https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg)
+8. [https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg]
+9. [https://www.abiresearch.com/blog/simultaneous-localization-and-mapping]
