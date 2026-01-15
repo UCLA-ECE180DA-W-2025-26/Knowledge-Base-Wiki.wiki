@@ -42,7 +42,7 @@ One of the most computationally intensive components of climate models is the si
 
 ### Ocean Modeling
 
-Ocean models simulate the movement of currents, temperature distribution, and salinity in the oceans. They often solve advection-diffusion equations and vorticity equations on a three-dimensional grid. These calculations are all parallelizable.
+Ocean models simulate the movement of currents, temperature distribution, and salinity in the oceans. They often solve advection-diffusion equations and vorticity equations on a three-dimensional grid. **`These calculations are all parallelizable, meaning GPU computing has high potential for reducing runtime.`**
 
 ### Example Usage
 
