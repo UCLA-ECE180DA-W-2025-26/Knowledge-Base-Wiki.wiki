@@ -30,6 +30,8 @@ When using INAs in medical devices, the circuit must be designed carefully to ke
 ## Challenges 
 Even though INAs are very useful in medical devices, there are always going to be some challenges and limitations. Small errors such as offset drift and temperature changes can affect measurement accuracy over time. Unwanted noise from the surroundings, body movement, or other sources can easily disrupt weak physiological signals. Designing wearable or portable systems requires carefully balancing power efficiency with the demands of accuracy and signal integrity. Additionally, size and cost constraints can limit the use of high performance components. 
 
+## How to 
+
 ## Future Trends and Conclusion
 INAs will continue to play an important role in the future of medical devices like the ECG, EEG, and EMG. Ongoing improvements to make them more power efficient and more integrated, which is essential for the growing field of wearable medical devices. Advances in low power CMOS technology allow these INAs to run longer on batteries while maintaining high accuracy. As medical systems move toward wireless and continuous monitoring, INAs will be key to capturing clean, reliable physiological signals. In the future, they are expected to work closely with AI based signal processing to provide faster and more precise health analysis. Overall, INAs remain a vital part of modern and emerging medical devices, supporting accurate diagnosis and better patient care.
 
