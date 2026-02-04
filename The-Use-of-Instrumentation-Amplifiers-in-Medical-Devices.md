@@ -49,8 +49,8 @@ To measure current on a PCB, an appropriate shunt resistor must be selected and 
 
 Connect the INA226 input pins:
 
-VIN+ connects to the upstream side of the shunt resistor.
-VIN− connects to the downstream side of the shunt resistor.
+* VIN+ connects to the upstream side of the shunt resistor.
+* VIN− connects to the downstream side of the shunt resistor.
 
 Important layout considerations include:
 
@@ -60,31 +60,29 @@ The maximum measurable current depends on the shunt resistor value because the I
 
 The INA226 requires several basic electrical connections:
 
-Supply Voltage (VCC): Typically between 2.7 V and 5.5 V
-Ground: Must be connected to PCB ground
-I2C Communication Lines:
-SDA (Serial Data Line)
-SCL (Serial Clock Line)
+* Supply Voltage (VCC): Typically between 2.7 V and 5.5 V
+* Ground: Must be connected to PCB ground
+* I2C Communication Lines:
+* SDA (Serial Data Line)
+* SCL (Serial Clock Line)
 
-These I2C lines connect to a microcontroller, FPGA, or processor, which reads the measurement data from the INA226. The easiest way to do this is using a simple microntroller such as an Arduino Nano or an ESP 32. 
+These I2C lines connect to a microcontroller, FPGA, or processor, which reads the measurement data from the INA226. The easiest way to do this is using a simple microcontroller such as an Arduino Nano or an ESP 32. 
 
-Additional requirements:
-
-Pull-up resistors are required on SDA and SCL lines.
+Make sure that pull-up resistors are required on SDA and SCL lines.
 Typical pull-up resistor values are around 4.7 k Ohms or 10 k Ohms.
 
 ### Step 4: Configure the Sensor in Firmware
 
 After completing the hardware connections, firmware must be written to configure the INA226 and read measurement data. The firmware should perform the following tasks:
 
-Initialize the I2C communication interface.
-Program calibration values based on the selected shunt resistor and measurement range.
-Read measurement registers containing:
+1. Initialize the I2C communication interface.
+2. Program calibration values based on the selected shunt resistor and measurement range.
+3. Read measurement registers containing:
 
-Shunt voltage
-Bus voltage
-Calculated current
-Calculated power
+* Shunt voltage
+* Bus voltage
+* Calculated current
+* Calculated power
 
 The INA226 includes internal analog-to-digital converters and scaling features, allowing it to directly output current in amperes and power in watts. Current and power are calculated via Ohm’s Law and the measured voltages. For example, the shunt voltage and resistance are known so current can be calculated with Ohm’s Law.
 
@@ -92,9 +90,9 @@ The INA226 includes internal analog-to-digital converters and scaling features, 
 
 Once configured, the INA226 continuously measures system current and voltage.Engineers typically validate performance using the following steps:
 
-Compare INA226 measurements with readings from a digital multimeter.
-Check measurement stability across multiple load conditions.
-Adjust averaging or filtering settings if noise is present.
+1. Compare INA226 measurements with readings from a digital multimeter.
+2. Check measurement stability across multiple load conditions.
+3. Adjust averaging or filtering settings if noise is present.
 
 
 ## Future Trends and Conclusion
