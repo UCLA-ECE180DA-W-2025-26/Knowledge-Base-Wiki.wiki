@@ -76,9 +76,6 @@ Histogram equalization can dramatically improve optical flow performance in chal
 
 ## Region of Interest Selection Strategies
 
-![Hand Detection ROI](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Hand_-_Pair.svg/400px-Hand_-_Pair.svg.png)
-*Figure 2: Region of Interest (ROI) selection isolating the hand for gesture analysis*
-
 The original article mentions using a region of interest (ROI) containing the hand, but selecting and tracking this region presents its own set of challenges. Static ROI placement, where a fixed rectangle defines the gesture area, offers simplicity but restricts user movement. Users must position their hand within a predefined zone, which can feel unnatural and limiting.
 
 Dynamic ROI tracking using skin color detection provides more flexibility. By converting the frame to HSV color space and thresholding for typical skin tones (hue values between 0-20 and 160-180, with appropriate saturation and value ranges), the system can locate and follow the hand as it moves through the frame. However, skin color detection struggles with varying lighting conditions and diverse skin tones, which connects directly to the bias concerns raised in the ethics section of the original article.
