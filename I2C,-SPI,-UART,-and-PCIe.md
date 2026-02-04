@@ -4,6 +4,8 @@ An integrated circuit rarely works in isolation within modern electronic systems
 
 This article looks at four popular serial communication protocols: Inter-Integrated Circuit (I2C), Serial Peripheral Interface (SPI), Universal Asynchronous Receiver/transmitter (UART), and Peripheral Component Interconnect Express (PCIe). Each of these protocols has its own goals, and its unique advantages and disadvantages. Understanding these differences becomes vital for the design of embedded systems and IoT devices.
 
+Although all four protocols transmit data serially, they were developed in response to very different technological constraints and eras. I2C, SPI, and UART emerged alongside early microcontrollers, where minimizing pin count, hardware cost, and implementation complexity were primary concerns. In contrast, PCIe was designed decades later to address the growing bandwidth demands of modern processors and high-speed peripherals. As a result, these protocols reflect fundamentally different design philosophies, ranging from simplicity and minimalism to layered architectures optimized for performance and reliability.
+
 **Note on Terminology:** Older documentation and resources often refer to master and slave devices, but we have used controller and peripheral for the new terminology. The newly favored terms have become standard across the electronics industry, adopted by the larger standard organizations. The concepts remain the same; only the nomenclature has been changed to be more inclusive and more professional.
 
 ## Inter-Integrated Circuit (I2C)
@@ -14,7 +16,7 @@ With multiple peripheral devices connected to the same two wires on the I2C bus,
 
 Data is transmitted one byte at a time, with each transmission being acknowledged by the receiver. It is up to the controller to either read from or write to the peripheral device. When the communication session is over, the controller issues a STOP condition (defined as a low-to-high transition on the SDA line while SCL is high) to free the bus for other transactions.
 
-## Advantages and Disadvantages
+### Advantages and Disadvantages
 
 I2C's main advantage is its simplicity and low pin-count. Sharing the same bus with just two wires is capable of connecting dozens of devices, making this method perfect for systems with limited GPIO pin availability. This protocol can also run in multi-controller configurations where more than one controller device can control the bus, though arbitration logic is needed for such a configuration.
 
