@@ -30,7 +30,72 @@ When using INAs in medical devices, the circuit must be designed carefully to ke
 ## Challenges 
 Even though INAs are very useful in medical devices, there are always going to be some challenges and limitations. Small errors such as offset drift and temperature changes can affect measurement accuracy over time. Unwanted noise from the surroundings, body movement, or other sources can easily disrupt weak physiological signals. Designing wearable or portable systems requires carefully balancing power efficiency with the demands of accuracy and signal integrity. Additionally, size and cost constraints can limit the use of high performance components. 
 
-## How to 
+## How to Use an Off the Shelf INA Sensor
+
+A commonly used Texas Instruments current and voltage monitoring device is the INA226, which is a high-precision current shunt and power monitor with a digital I2C interface. The INA226 measures both the voltage across a shunt resistor and the bus supply voltage, allowing it to calculate current and power flowing through a circuit. The INA226 monitors current by sensing the small voltage drop created when current flows through a resistor placed in series with the load.
+
+### Step 1: Understand the Measurement Principle
+
+The INA226 operates using a shunt resistor current sensing method. A precision resistor is placed in series with the current path on the PCB. When current flows through this resistor, a small voltage drop is generated. The INA226 measures this voltage drop and calculates current using Ohm’s Law:
+
+Current is calculated as:
+Current = Shunt Voltage / Shunt Resistance
+
+The device also measures the system bus voltage separately. Using both measurements, the INA226 can calculate total power consumption. This method allows accurate current measurement without significantly interrupting the circuit’s normal operation.
+
+### Step 2: Choose and Place the Shunt Resistor
+
+To measure current on a PCB, an appropriate shunt resistor must be selected and installed correctly. Select a precision low-value resistor, typically in the milliohm range. Make sure that the resistor can handle the power consumed by the resistor. Oftentimes resistors need to be rated for over 2W and have a big PCB package such as 2512. Place the resistor in series with the load whose current you want to measure.
+
+Connect the INA226 input pins:
+
+VIN+ connects to the upstream side of the shunt resistor.
+VIN− connects to the downstream side of the shunt resistor.
+
+Important layout considerations include:
+
+The maximum measurable current depends on the shunt resistor value because the INA226 measures only small voltage drops. The shunt resistor should be placed close to the INA226 to reduce noise. Kelvin connections are recommended to reduce measurement error caused by PCB trace resistance.
+
+### Step 3: Provide Power and Communication Connections
+
+The INA226 requires several basic electrical connections:
+
+Supply Voltage (VCC): Typically between 2.7 V and 5.5 V
+Ground: Must be connected to PCB ground
+I2C Communication Lines:
+SDA (Serial Data Line)
+SCL (Serial Clock Line)
+
+These I2C lines connect to a microcontroller, FPGA, or processor, which reads the measurement data from the INA226. The easiest way to do this is using a simple microntroller such as an Arduino Nano or an ESP 32. 
+
+Additional requirements:
+
+Pull-up resistors are required on SDA and SCL lines.
+Typical pull-up resistor values are around 4.7 k Ohms or 10 k Ohms.
+
+### Step 4: Configure the Sensor in Firmware
+
+After completing the hardware connections, firmware must be written to configure the INA226 and read measurement data. The firmware should perform the following tasks:
+
+Initialize the I2C communication interface.
+Program calibration values based on the selected shunt resistor and measurement range.
+Read measurement registers containing:
+
+Shunt voltage
+Bus voltage
+Calculated current
+Calculated power
+
+The INA226 includes internal analog-to-digital converters and scaling features, allowing it to directly output current in amperes and power in watts. Current and power are calculated via Ohm’s Law and the measured voltages. For example, the shunt voltage and resistance are known so current can be calculated with Ohm’s Law.
+
+### Step 5: Validate PCB Measurements
+
+Once configured, the INA226 continuously measures system current and voltage.Engineers typically validate performance using the following steps:
+
+Compare INA226 measurements with readings from a digital multimeter.
+Check measurement stability across multiple load conditions.
+Adjust averaging or filtering settings if noise is present.
+
 
 ## Future Trends and Conclusion
 INAs will continue to play an important role in the future of medical devices like the ECG, EEG, and EMG. Ongoing improvements to make them more power efficient and more integrated, which is essential for the growing field of wearable medical devices. Advances in low power CMOS technology allow these INAs to run longer on batteries while maintaining high accuracy. As medical systems move toward wireless and continuous monitoring, INAs will be key to capturing clean, reliable physiological signals. In the future, they are expected to work closely with AI based signal processing to provide faster and more precise health analysis. Overall, INAs remain a vital part of modern and emerging medical devices, supporting accurate diagnosis and better patient care.
@@ -44,6 +109,7 @@ https://www.electronics-tutorials.ws/opamp/instrumentation-amplifier.html
 <br>https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes2.pdf
 <br>https://en.wikipedia.org/wiki/Instrumentation_amplifier
 <br>https://www.circuitlab.com/circuit/9x6jt5m74u23/ecg-circuit-christopher-iuliucci/
+<br>https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fina226-q1
 
 
 
